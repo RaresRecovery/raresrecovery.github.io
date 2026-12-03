@@ -47,6 +47,15 @@ header{height:76px;padding:0 max(6vw,24px);display:flex;align-items:center;justi
 .top-method h3{font:22px Georgia,serif;margin:0 0 9px;color:var(--forest)}
 .top-method p{font-size:13px;color:#5d695f;margin:0 0 12px}
 .top-method .btn{margin:4px 5px 4px 0}
+.gofundme-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.gofundme-card{background:#fffefa;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
+.gofundme-card>a:first-child{display:block;overflow:hidden}
+.gofundme-card img{width:100%;height:180px;object-fit:cover;object-position:center}
+.gofundme-card-copy{padding:15px;display:flex;flex:1;flex-direction:column;align-items:flex-start}
+.gofundme-card-copy h4{font:21px/1.2 Georgia,serif;margin:0 0 8px;color:var(--forest)}
+.gofundme-card-copy p{font-size:13px;color:#5d695f;margin:0 0 14px}
+.gofundme-card-copy .btn{margin-top:auto}
+@media(max-width:600px){.gofundme-cards{grid-template-columns:1fr}.gofundme-card img{height:210px}}
 .top-bank-row{padding:9px 0;border-top:1px solid var(--line);font-size:12px}
 .top-bank-row strong{display:block;color:#8b6a3e;font-size:10px;letter-spacing:1px}
 .top-bank-row code{font:700 12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;color:var(--forest)}
@@ -154,11 +163,19 @@ footer a{color:#e0c49a;text-decoration:none}
    <p id="top-support-intro">Every contribution helps with treatment, daily care and bringing Rareș home to Romania.</p>
   </div>
   <div class="top-support-methods">
-   <div class="top-method">
+   <div class="top-method" style="grid-column:1/-1">
     <h3 id="top-gofundme-title">GoFundMe campaigns</h3>
-    <p id="top-gofundme-desc">The original campaign is the main fundraiser. You can also visit the Bring Rareș Home campaign.</p>
-    <a class="btn" href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener" id="top-gofundme-main">Original campaign</a>
-    <a class="btn" href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener" id="top-gofundme-home">Bring Rareș Home</a>
+    <p id="top-gofundme-desc">Choose a campaign to read its story and donate securely through GoFundMe.</p>
+    <div class="gofundme-cards">
+     <article class="gofundme-card">
+      <a href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener" aria-label="Open the original GoFundMe campaign"><img src="images/97132951_1763982914145508_r.jfif" alt="Rareș during his recovery, in a photograph from the campaign"></a>
+      <div class="gofundme-card-copy"><h4 id="top-gofundme-main-title">Rares is fighting for his life after a severe crash</h4><p id="top-gofundme-main-desc">The original fundraiser that introduced Rareș’s story to supporters.</p><a class="btn" href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener" id="top-gofundme-main">Open original campaign</a></div>
+     </article>
+     <article class="gofundme-card">
+      <a href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener" aria-label="Open the Bring Rareș Home GoFundMe campaign"><img src="images/A921733D-4D65-4889-BEAC-3574FFE10CBD.jpg" alt="Rareș during a clinical assessment, with members of the medical team"></a>
+      <div class="gofundme-card-copy"><h4 id="top-gofundme-home-title">Help Bring Rareș Home</h4><p id="top-gofundme-home-desc">The campaign focused on his medical transfer to Romania and the next stage of recovery.</p><a class="btn" href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener" id="top-gofundme-home">Open Bring Rareș Home</a></div>
+     </article>
+    </div>
    </div>
    <div class="top-method">
     <h3 id="top-revolut-title">Revolut · Rodica, Rareș’s mother</h3>
@@ -292,7 +309,7 @@ ro:[
 [".revolut-box .kicker","Sprijin direct"],[".revolut-box h3","Sprijin pentru Rareș prin mama sa"],
 [".revolut-box p","Dacă preferi să trimiți o contribuție directă, poți folosi contul Revolut al Rodicăi, mama lui Rareș."],[".revolut-box .btn","Trimite prin Revolut"],
 ["#bank-kicker","Transfer bancar · Cont personal"],["#bank-title","Conturile bancare ale Rodicăi Tomache"],["#bank-intro","Pentru transfer bancar direct, folosește contul corespunzător monedei donației."],["#bank-lei-label","RON · Lei"],["#bank-eur-label","EUR · Euro"],["#bank-usd-label","USD · Dolari americani"],["#bank-meta","Titular: RODICA TOMACHE · Raiffeisen Bank"],
-["#top-support-kicker","Modalități de a-l sprijini pe Rareș"],["#top-support-title","Alege cum dorești să ajuți"],["#top-support-intro","Fiecare contribuție ajută la tratament, îngrijirea zilnică și aducerea lui Rareș acasă, în România."],["#top-gofundme-title","Campanii GoFundMe"],["#top-gofundme-desc","Campania inițială este principala strângere de fonduri. Poți accesa și campania Adu-l pe Rareș acasă."],["#top-gofundme-main","Campania inițială"],["#top-gofundme-home","Adu-l pe Rareș acasă"],["#top-revolut-title","Revolut · Rodica, mama lui Rareș"],["#top-revolut-desc","Trimite o contribuție directă către Rodica, prin contul său Revolut."],["#top-revolut-button","Trimite prin Revolut"],["#top-bank-title","Transfer bancar · Rodica Tomache"],["#top-bank-desc","Conturi personale Raiffeisen Bank. Alege contul corespunzător monedei donației."],["#top-bank-ron","RON · Lei"],["#top-bank-eur","EUR · Euro"],["#top-bank-usd","USD · Dolari americani"],["#top-bank-holder","Titular: RODICA TOMACHE · Raiffeisen Bank"],["footer p:nth-child(2)","O inițiativă umanitară pentru Rareș Tomache și familia sa."]
+["#top-support-kicker","Modalități de a-l sprijini pe Rareș"],["#top-support-title","Alege cum dorești să ajuți"],["#top-support-intro","Fiecare contribuție ajută la tratament, îngrijirea zilnică și aducerea lui Rareș acasă, în România."],["#top-gofundme-title","Campanii GoFundMe"],["#top-gofundme-desc","Alege o campanie pentru a-i citi povestea și a dona în siguranță prin GoFundMe."],["#top-gofundme-main-title","Rareș luptă pentru viața sa după un accident grav"],["#top-gofundme-main-desc","Campania inițială care a făcut cunoscută povestea lui Rareș celor care îl susțin."],["#top-gofundme-main","Deschide campania inițială"],["#top-gofundme-home-title","Adu-l pe Rareș acasă"],["#top-gofundme-home-desc","Campania dedicată transferului medical în România și următoarei etape de recuperare."],["#top-gofundme-home","Deschide campania Adu-l acasă"],["#top-revolut-title","Revolut · Rodica, mama lui Rareș"],["#top-revolut-desc","Trimite o contribuție directă către Rodica, prin contul său Revolut."],["#top-revolut-button","Trimite prin Revolut"],["#top-bank-title","Transfer bancar · Rodica Tomache"],["#top-bank-desc","Conturi personale Raiffeisen Bank. Alege contul corespunzător monedei donației."],["#top-bank-ron","RON · Lei"],["#top-bank-eur","EUR · Euro"],["#top-bank-usd","USD · Dolari americani"],["#top-bank-holder","Titular: RODICA TOMACHE · Raiffeisen Bank"],["footer p:nth-child(2)","O inițiativă umanitară pentru Rareș Tomache și familia sa."]
 ],
 en:[
 ["nav a:nth-child(1)","His story"],["nav a:nth-child(2)","Photos"],["nav a:nth-child(3)","Treatment"],["nav a:nth-child(4)","Bring him home"],
@@ -323,7 +340,7 @@ en:[
 [".revolut-box .kicker","Direct support"],[".revolut-box h3","Support Rareș through his mother"],
 [".revolut-box p","For anyone who prefers to send a contribution directly, you can use the Revolut account of Rodica, Rareș's mother."],[".revolut-box .btn","Send via Revolut"],
 ["#bank-kicker","Bank transfer · Personal account"],["#bank-title","Bank accounts in Rodica Tomache’s name"],["#bank-intro","For direct bank transfers, use the account matching the currency of your donation."],["#bank-lei-label","RON · Romanian lei"],["#bank-eur-label","EUR · Euro"],["#bank-usd-label","USD · US dollars"],["#bank-meta","Account holder: RODICA TOMACHE · Raiffeisen Bank"],
-["#top-support-kicker","Ways to support Rareș"],["#top-support-title","Choose how you would like to help"],["#top-support-intro","Every contribution helps with treatment, daily care and bringing Rareș home to Romania."],["#top-gofundme-title","GoFundMe campaigns"],["#top-gofundme-desc","The original campaign is the main fundraiser. You can also visit the Bring Rareș Home campaign."],["#top-gofundme-main","Original campaign"],["#top-gofundme-home","Bring Rareș Home"],["#top-revolut-title","Revolut · Rodica, Rareș’s mother"],["#top-revolut-desc","Send a direct contribution to Rodica using her Revolut account."],["#top-revolut-button","Send via Revolut"],["#top-bank-title","Bank transfer · Rodica Tomache"],["#top-bank-desc","Personal Raiffeisen Bank accounts. Choose the account matching the currency of your donation."],["#top-bank-ron","RON · Romanian lei"],["#top-bank-eur","EUR · Euro"],["#top-bank-usd","USD · US dollars"],["#top-bank-holder","Account holder: RODICA TOMACHE · Raiffeisen Bank"],["footer p:nth-child(2)","A humanitarian effort for Rareș Tomache and his family."]
+["#top-support-kicker","Ways to support Rareș"],["#top-support-title","Choose how you would like to help"],["#top-support-intro","Every contribution helps with treatment, daily care and bringing Rareș home to Romania."],["#top-gofundme-title","GoFundMe campaigns"],["#top-gofundme-desc","Choose a campaign to read its story and donate securely through GoFundMe."],["#top-gofundme-main-title","Rares is fighting for his life after a severe crash"],["#top-gofundme-main-desc","The original fundraiser that introduced Rareș’s story to supporters."],["#top-gofundme-main","Open original campaign"],["#top-gofundme-home-title","Help Bring Rareș Home"],["#top-gofundme-home-desc","The campaign focused on his medical transfer to Romania and the next stage of recovery."],["#top-gofundme-home","Open Bring Rareș Home"],["#top-revolut-title","Revolut · Rodica, Rareș’s mother"],["#top-revolut-desc","Send a direct contribution to Rodica using her Revolut account."],["#top-revolut-button","Send via Revolut"],["#top-bank-title","Bank transfer · Rodica Tomache"],["#top-bank-desc","Personal Raiffeisen Bank accounts. Choose the account matching the currency of your donation."],["#top-bank-ron","RON · Romanian lei"],["#top-bank-eur","EUR · Euro"],["#top-bank-usd","USD · US dollars"],["#top-bank-holder","Account holder: RODICA TOMACHE · Raiffeisen Bank"],["footer p:nth-child(2)","A humanitarian effort for Rareș Tomache and his family."]
 ]};
 function setLanguage(lang){
  const entries=copy[lang]||copy.en;
