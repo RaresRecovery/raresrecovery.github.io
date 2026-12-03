@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://raresrecovery.github.io/sitemap.xml
