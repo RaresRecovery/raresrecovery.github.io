@@ -80,6 +80,13 @@ h2{font-size:clamp(34px,4.2vw,52px);line-height:1.12;margin:12px 0 24px;color:va
 .intro{max-width:830px;font:20px/1.65 Georgia,serif;color:#4e5b53}
 .story{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:34px;color:#56635a}
 .story p{margin:0 0 18px}
+.timeline-section{background:#fffefa}
+.timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.timeline-item{border-top:2px solid var(--gold);padding:20px 18px 18px;background:#f6f3ec}
+.timeline-date{font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#987447}
+.timeline-item h3{font-size:24px;line-height:1.2;color:var(--forest);margin:9px 0}
+.timeline-item p{font-size:14px;color:#59665d;margin:0}
+@media(max-width:680px){.timeline{grid-template-columns:1fr}.timeline-item{padding:18px}}
 .updates-section{background:#f0ede5}
 .updates-intro{max-width:780px;color:#59665d;font:18px/1.65 Georgia,serif}
 .updates-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
@@ -147,7 +154,7 @@ footer a{color:#e0c49a;text-decoration:none}
 </style>
 </head>
 <body>
-<header><div class="brand">RAREȘ <span>RECOVERY</span></div><nav><a href="#story">His story</a><a href="#updates">Updates</a><a href="#photos">Photos</a><a href="#treatment">Treatment</a><a href="#home">Bring him home</a></nav></header>
+<header><div class="brand">RAREȘ <span>RECOVERY</span></div><nav><a href="#story" id="nav-story">His story</a><a href="#journey" id="nav-journey">Journey</a><a href="#updates" id="nav-updates">Updates</a><a href="#photos" id="nav-photos">Photos</a><a href="#treatment" id="nav-treatment">Treatment</a><a href="#home" id="nav-home">Bring him home</a></nav></header>
 <main>
 <section class="hero" style="padding:0">
  <div class="hero-copy">
@@ -218,6 +225,16 @@ footer a{color:#e0c49a;text-decoration:none}
  <div class="story">
   <div><p>Rareș suffered a severe traumatic brain injury, a bifrontal subdural haematoma and a right haemothorax. Doctors performed emergency brain surgery — a bifrontal craniectomy and clot evacuation — and inserted a right chest drain.</p><p>He spent a prolonged period in intensive care, requiring an induced coma, intubation, mechanical ventilation and continuous monitoring.</p></div>
   <div><p>After a long hospital stay, he was discharged in February 2026. He continues to need daily care and specialised rehabilitation. His wife, Agung, is his full-time caregiver while also looking after their young son, Aron.</p><p>The family is living in adapted rented accommodation in Bali, with a hospital bed and equipment needed for his care.</p></div>
+ </div>
+</div></section>
+<section class="timeline-section" id="journey"><div class="wrap">
+ <div class="kicker" id="journey-kicker">The road so far</div>
+ <h2 id="journey-title">Rareș’s recovery journey.</h2>
+ <p class="intro" id="journey-intro">A few key milestones in a journey that is still continuing. We will add to this timeline as the family shares confirmed dates and developments.</p>
+ <div class="timeline">
+  <article class="timeline-item"><div class="timeline-date" id="journey-date-1">22 November 2025</div><h3 id="journey-title-1">The accident in Bali</h3><p id="journey-text-1">Rareș was seriously injured in a motorcycle collision with a bus and needed emergency surgery and intensive care.</p></article>
+  <article class="timeline-item"><div class="timeline-date" id="journey-date-2">February 2026</div><h3 id="journey-title-2">Discharged from hospital</h3><p id="journey-text-2">After a prolonged hospital stay, Rareș was discharged and continued his recovery with daily care and specialised rehabilitation in Bali.</p></article>
+  <article class="timeline-item"><div class="timeline-date" id="journey-date-3">Ongoing</div><h3 id="journey-title-3">Recovery continues</h3><p id="journey-text-3">He continues treatment and rehabilitation. Recent progress includes humming, purposeful interaction with a guitar, repositioning himself in bed and intermittently speaking or repeating words.</p></article>
  </div>
 </div></section>
 <section class="updates-section" id="updates"><div class="wrap">
@@ -306,6 +323,11 @@ ro:[
 [".hero-copy .btn","Sprijină-l pe Rareș"],[".secondary-link","Citește campania „Adu-l pe Rareș acasă”"],
 ["#story .kicker","Povestea lui"],["#story h2","Un moment a schimbat totul."],
 ["#story .intro","Rareș Tomache, în vârstă de 35 de ani, este din Suceava, România. Este soț și tată. Pe 22 noiembrie 2025, în timp ce se afla în Bali, Indonezia, a fost implicat într-un accident grav de motocicletă cu un autobuz."],
+["#nav-story","Povestea lui"],["#nav-journey","Etapele recuperării"],["#nav-updates","Noutăți"],["#nav-photos","Fotografii"],["#nav-treatment","Tratament"],["#nav-home","Adu-l acasă"],
+["#journey-kicker","Drumul parcurs până acum"],["#journey-title","Drumul recuperării lui Rareș."],["#journey-intro","Câteva momente importante dintr-un drum care continuă. Vom completa această cronologie pe măsură ce familia confirmă date și evoluții."],
+["#journey-date-1","22 noiembrie 2025"],["#journey-title-1","Accidentul din Bali"],["#journey-text-1","Rareș a fost grav rănit într-un accident de motocicletă cu un autobuz și a avut nevoie de intervenție chirurgicală de urgență și terapie intensivă."],
+["#journey-date-2","Februarie 2026"],["#journey-title-2","Externarea din spital"],["#journey-text-2","După o perioadă îndelungată de spitalizare, Rareș a fost externat și și-a continuat recuperarea în Bali, cu îngrijire zilnică și tratament specializat."],
+["#journey-date-3","În continuare"],["#journey-title-3","Recuperarea continuă"],["#journey-text-3","Rareș continuă tratamentul și recuperarea. Printre progresele recente se numără fredonatul, interacțiunea intenționată cu chitara, repoziționarea în pat și momentele în care vorbește sau repetă cuvinte."],
 [".story div:first-child p:first-child","Rareș a suferit un traumatism cranio-cerebral sever, un hematom subdural bifrontal și un hemotorax drept. Medicii au efectuat o intervenție neurochirurgicală de urgență — craniectomie bifrontală și evacuarea hematomului — și au montat un dren toracic pe partea dreaptă."],
 [".story div:first-child p:last-child","A petrecut o perioadă îndelungată la terapie intensivă, necesitând comă indusă, intubație, ventilație mecanică și monitorizare continuă."],
 [".story div:last-child p:first-child","După o spitalizare îndelungată, a fost externat în februarie 2026. Are în continuare nevoie de îngrijire zilnică și recuperare specializată. Soția sa, Agung, îi este îngrijitor permanent și are grijă, în același timp, de fiul lor, Aron."],
@@ -337,6 +359,11 @@ en:[
 [".hero-copy .btn","Support Rareș"],[".secondary-link","Read the Bring Rareș Home campaign"],
 ["#story .kicker","His story"],["#story h2","One moment changed everything."],
 ["#story .intro","Rareș Tomache, 35, is from Suceava, Romania. He is a husband and father. On 22 November 2025, while in Bali, Indonesia, he was involved in a serious motorcycle collision with a bus."],
+["#nav-story","His story"],["#nav-journey","Journey"],["#nav-updates","Updates"],["#nav-photos","Photos"],["#nav-treatment","Treatment"],["#nav-home","Bring him home"],
+["#journey-kicker","The road so far"],["#journey-title","Rareș’s recovery journey."],["#journey-intro","A few key milestones in a journey that is still continuing. We will add to this timeline as the family shares confirmed dates and developments."],
+["#journey-date-1","22 November 2025"],["#journey-title-1","The accident in Bali"],["#journey-text-1","Rareș was seriously injured in a motorcycle collision with a bus and needed emergency surgery and intensive care."],
+["#journey-date-2","February 2026"],["#journey-title-2","Discharged from hospital"],["#journey-text-2","After a prolonged hospital stay, Rareș was discharged and continued his recovery with daily care and specialised rehabilitation in Bali."],
+["#journey-date-3","Ongoing"],["#journey-title-3","Recovery continues"],["#journey-text-3","He continues treatment and rehabilitation. Recent progress includes humming, purposeful interaction with a guitar, repositioning himself in bed and intermittently speaking or repeating words."],
 [".story div:first-child p:first-child","Rareș suffered a severe traumatic brain injury, a bifrontal subdural haematoma and a right haemothorax. Doctors performed emergency brain surgery — a bifrontal craniectomy and clot evacuation — and inserted a right chest drain."],
 [".story div:first-child p:last-child","He spent a prolonged period in intensive care, requiring an induced coma, intubation, mechanical ventilation and continuous monitoring."],
 [".story div:last-child p:first-child","After a long hospital stay, he was discharged in February 2026. He continues to need daily care and specialised rehabilitation. His wife, Agung, is his full-time caregiver while also looking after their young son, Aron."],
