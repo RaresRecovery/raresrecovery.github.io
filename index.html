@@ -206,7 +206,10 @@ main section{padding:clamp(58px,7vw,88px) clamp(22px,7vw,100px)}
 .waiting-section .instagram-moments{margin:0}
 .waiting-section .instagram-heading{text-align:center;max-width:760px;margin:0 auto 28px}
 .waiting-section .instagram-heading h3{font:clamp(30px,4vw,42px) Georgia,serif;color:var(--forest);margin:8px 0 12px}
-.waiting-section .instagram-grid{align-items:start}
+.waiting-section .instagram-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start;max-width:1180px;margin:0 auto}
+.waiting-section .instagram-post{min-width:0}
+@media(max-width:850px){.waiting-section .instagram-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.waiting-section .instagram-grid{grid-template-columns:1fr}}
 .wrap{max-width:1080px}
 .kicker{font-size:10px;letter-spacing:2px;color:#a17b48}
 h2{font-size:clamp(32px,4vw,48px);font-family:Georgia,serif;letter-spacing:-.5px;color:#183b43;margin:10px 0 20px}
@@ -310,6 +313,19 @@ footer a{color:#e5c99f}
   <button type="button" id="copy-link"><span aria-hidden="true">🔗</span> COPY WEBSITE LINK</button>
  </div>
 </section>
+<section class="waiting-section" id="waiting-with-you"><div class="wrap">
+ <div class="instagram-moments">
+
+  <div class="instagram-heading"><div class="kicker" id="instagram-kicker">Shared by Waiting With You</div><h3 id="instagram-title">More moments from Rareș’s life</h3><p id="instagram-intro">These posts were shared by the people documenting Rareș’s journey. The final post is a particularly meaningful moment with his son.</p></div>
+  <div class="instagram-grid">
+   <div class="instagram-post"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfD-JYNvgLc/" data-instgrm-version="14"></blockquote><a href="https://www.instagram.com/p/DfD-JYNvgLc/" target="_blank" rel="noopener">View original Instagram post</a></div>
+   <div class="instagram-post"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/De0lvrbB731/" data-instgrm-version="14"></blockquote><a href="https://www.instagram.com/p/De0lvrbB731/" target="_blank" rel="noopener">View original Instagram post</a></div>
+   <div class="instagram-post instagram-featured"><div class="featured-label" id="instagram-featured-label">A special moment with his son</div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Def8axQNhlj/" data-instgrm-version="14"></blockquote><a href="https://www.instagram.com/p/Def8axQNhlj/" target="_blank" rel="noopener">View original Instagram post</a></div>
+  </div>
+ 
+ </div>
+</div></section>
+<script async src="https://www.instagram.com/embed.js"></script>
 <section class="top-support" id="top-support">
  <div class="top-support-inner">
   <div class="top-support-head">
@@ -447,19 +463,7 @@ footer a{color:#e5c99f}
   <p class="bank-meta" id="bank-meta">Account holder: RODICA TOMACHE · Raiffeisen Bank</p>
  </div>
 </div></section>
-<section class="waiting-section" id="waiting-with-you"><div class="wrap">
- <div class="instagram-moments">
 
-  <div class="instagram-heading"><div class="kicker" id="instagram-kicker">Shared by Waiting With You</div><h3 id="instagram-title">More moments from Rareș’s life</h3><p id="instagram-intro">These posts were shared by the people documenting Rareș’s journey. The final post is a particularly meaningful moment with his son.</p></div>
-  <div class="instagram-grid">
-   <div class="instagram-post"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfD-JYNvgLc/" data-instgrm-version="14"></blockquote><a href="https://www.instagram.com/p/DfD-JYNvgLc/" target="_blank" rel="noopener">View original Instagram post</a></div>
-   <div class="instagram-post"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/De0lvrbB731/" data-instgrm-version="14"></blockquote><a href="https://www.instagram.com/p/De0lvrbB731/" target="_blank" rel="noopener">View original Instagram post</a></div>
-   <div class="instagram-post instagram-featured"><div class="featured-label" id="instagram-featured-label">A special moment with his son</div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Def8axQNhlj/" data-instgrm-version="14"></blockquote><a href="https://www.instagram.com/p/Def8axQNhlj/" target="_blank" rel="noopener">View original Instagram post</a></div>
-  </div>
- 
- </div>
-</div></section>
-<script async src="https://www.instagram.com/embed.js"></script>
 </main>
 <footer><p><strong>RAREȘ RECOVERY</strong></p><p>A humanitarian effort for Rareș Tomache and his family.</p><p><a href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash">Original campaign</a> &nbsp;·&nbsp; <a href="https://www.gofundme.com/f/help-bring-rares-home">Bring Rareș Home</a> &nbsp;·&nbsp; <a href="https://revolut.me/rodicaat9l">Revolut for Rodica</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/waitingwithyou__/" target="_blank" rel="noopener">Instagram · Waiting With You</a></p></footer>
 <script>
