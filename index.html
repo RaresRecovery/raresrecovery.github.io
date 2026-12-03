@@ -1,182 +1,122 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#14251f">
-<title>Rares Recovery | Help Bring Rareș Home</title>
-<meta name="description" content="Rareș Tomache's recovery journey, current treatment in Bali and the effort to bring him home safely to Romania.">
+<meta name="theme-color" content="#17251f">
+<title>Rareș Tomache | Help Bring Him Home</title>
+<meta name="description" content="Follow Rareș Tomache's recovery journey and help bring him safely home to Romania.">
+<link rel="preconnect" href="https://images.gofundme.com">
+<link rel="preconnect" href="https://d2g8igdw686xgo.cloudfront.net">
 <style>
-:root{--dark:#14251f;--green:#284b3c;--cream:#f7f5ef;--gold:#d7ad72;--ink:#26332d;--muted:#66736b}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.7 Arial,Helvetica,sans-serif}
-a{color:inherit}
-header{background:var(--dark);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:22px}
-.logo{font-size:18px;font-weight:800;letter-spacing:2px;white-space:nowrap}
-nav{display:flex;gap:22px;flex-wrap:wrap}
-nav a{font-size:13px;color:#e6eee8;text-decoration:none}
-nav a:hover{color:var(--gold)}
-.hero{background:var(--dark);color:white;display:grid;grid-template-columns:1.05fr .95fr;min-height:570px}
-.hero-copy{padding:90px 8%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.kicker,.eyebrow{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);font-weight:bold}
-h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:normal}
-h1{font-size:clamp(44px,6vw,76px);line-height:1.05;margin:18px 0}
-.hero-copy p{font-size:19px;color:#e2e9e3;max-width:570px;margin:0 0 28px}
-.hero-photo{min-height:420px;display:flex;align-items:center;justify-content:center;padding:36px;background:linear-gradient(145deg,#203b30,#101d17);text-align:center}
-.photo-placeholder{max-width:440px;padding:48px 28px;border:1px solid rgba(215,173,114,.55);color:#f7f5ef}
-.photo-placeholder span{font-family:Georgia,'Times New Roman',serif;font-size:clamp(28px,4vw,46px);letter-spacing:2px}
-.photo-placeholder p{font-size:18px;color:#e2e9e3;margin:14px 0}
-.photo-placeholder small{color:var(--gold);letter-spacing:1px;text-transform:uppercase;font-size:11px}
-.button{display:inline-block;background:var(--gold);color:#18251e;text-decoration:none;padding:14px 25px;border-radius:3px;font-size:12px;font-weight:bold;letter-spacing:1.2px}
-.button:hover{background:#e8c797}
-section{padding:78px 8%}
-.container{max-width:1080px;margin:auto}
-.section-kicker{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:#987347;font-weight:bold}
-h2{font-size:clamp(32px,4vw,47px);line-height:1.16;color:var(--dark);margin:10px 0 22px}
-.lead{font-size:18px;color:#56645b;max-width:850px}
-.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
-.story-grid p{margin-top:0}
-.dark{background:var(--dark);color:#e5ece6}
-.dark h2{color:white}
-.dark .section-kicker{color:var(--gold)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:35px}
-.card{border-top:1px solid #718477;padding:18px 4px 0}
-.card h3{font-size:24px;color:#f0d7b2;margin:0 0 8px}
-.card p{color:#d1ddd4;margin:0}
-.callout{background:#eae8df;text-align:center}
-.callout p{max-width:760px;margin:0 auto 24px;color:#56645b}
-.amount{font-family:Georgia,serif;font-size:clamp(38px,5vw,58px);color:var(--dark);margin:14px 0}
-ul.needs{padding-left:22px;color:#56645b}
-ul.needs li{padding:5px 0}
-.note{font-size:13px;color:#68756d;margin-top:16px}
-footer{background:#0d1914;color:#cbd5ce;text-align:center;padding:32px 18px;font-size:13px}
-footer a{color:var(--gold)}
-@media(max-width:760px){
- header{flex-direction:column;padding:17px 5%}
- nav{justify-content:center;gap:12px}
- nav a{font-size:12px}
- .hero{grid-template-columns:1fr}
- .hero-copy{padding:65px 7% 48px}
- .hero-photo{min-height:300px;max-height:380px}
- .hero-photo img{min-height:300px;max-height:380px}
- section{padding:58px 7%}
- .story-grid,.cards{grid-template-columns:1fr;gap:22px}
+:root{--ink:#17251f;--forest:#20382e;--cream:#f6f3ec;--paper:#fffefa;--gold:#c9a46c;--muted:#69756e;--line:#e4e0d6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 Inter,Arial,sans-serif}
+a{color:inherit}img{max-width:100%;display:block}
+header{height:76px;padding:0 max(6vw,24px);display:flex;align-items:center;justify-content:space-between;background:var(--paper);border-bottom:1px solid var(--line)}
+.brand{font-size:13px;font-weight:800;letter-spacing:2.4px}.brand span{color:#a17b48}
+nav{display:flex;gap:26px}nav a{text-decoration:none;font-size:13px;color:#4d5b52}nav a:hover{color:#9a7544}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:590px;background:var(--forest);color:white}
+.hero-copy{padding:90px max(6vw,28px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.eyebrow{font-size:11px;letter-spacing:2.7px;text-transform:uppercase;color:#e0c49a;font-weight:700}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+h1{font-size:clamp(48px,6.2vw,82px);line-height:.99;letter-spacing:-1.7px;margin:22px 0}
+.hero-copy p{font-size:18px;line-height:1.7;color:#e1e9e2;max-width:520px;margin:0 0 30px}
+.hero-image{position:relative;min-height:590px;overflow:hidden;background:#293b31}
+.hero-image img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center}
+.hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,37,31,.18),transparent 40%),linear-gradient(0deg,rgba(13,25,19,.25),transparent 40%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 23px;background:var(--gold);color:#18251e;text-decoration:none;text-transform:uppercase;letter-spacing:1.1px;font-size:11px;font-weight:800;border-radius:2px;transition:background .2s}
+.btn:hover{background:#dfc092}.secondary-link{display:inline-block;margin-top:18px;color:#ead6b8;font-size:13px;text-decoration:underline;text-underline-offset:4px}
+main section{padding:88px max(7vw,28px)}.wrap{max-width:1100px;margin:auto}
+.kicker{font-size:11px;letter-spacing:2.3px;text-transform:uppercase;color:#9a7544;font-weight:800}
+h2{font-size:clamp(34px,4.2vw,52px);line-height:1.12;margin:12px 0 24px;color:var(--ink)}
+.intro{max-width:830px;font:20px/1.65 Georgia,serif;color:#4e5b53}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:34px;color:#56635a}
+.story p{margin:0 0 18px}
+.photo-section{background:var(--paper)}
+.gallery{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin-top:34px;align-items:stretch}
+.gallery figure{margin:0;overflow:hidden;background:#e8e4da;min-height:300px}
+.gallery img{width:100%;height:100%;min-height:300px;object-fit:cover}
+.gallery figure:first-child img{object-position:center 42%}
+.caption{font-size:12px;color:var(--muted);margin-top:12px}
+.dark{background:var(--ink);color:#e9eee9}
+.dark h2{color:#fff}.dark .kicker{color:#dfc092}
+.dark .intro{color:#d3ddd5}
+.therapy{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:42px}
+.therapy article{border-top:1px solid #536259;padding-top:18px}
+.therapy h3{font-size:25px;color:#e5c99f;margin:0 0 8px}.therapy p{margin:0;color:#d0d9d2;font-size:14px}
+.trial{margin-top:32px;padding:22px 24px;border-left:2px solid var(--gold);background:#22342b;color:#d8e1da}
+.transfer{display:grid;grid-template-columns:1fr .75fr;gap:50px;align-items:center}
+.estimate{padding:32px;background:#ece7dc;text-align:center}
+.estimate strong{display:block;font:52px Georgia,serif;color:var(--forest)}
+.estimate span{display:block;color:#69756e;font-size:12px;margin-top:5px}
+.needs{columns:2;padding-left:20px;color:#59665d}.needs li{padding:6px 0;break-inside:avoid}
+.donate{background:#eee9de;text-align:center}
+.donate .wrap{max-width:760px}.donate p{color:#5d695f;margin:0 auto 26px}
+.donate .btn{margin:6px}
+footer{background:#101b16;color:#cbd5cd;text-align:center;padding:34px 20px;font-size:12px}
+footer a{color:#e0c49a;text-decoration:none}
+@media(max-width:780px){
+ header{height:auto;min-height:68px;padding:18px 22px;flex-direction:column;gap:14px}
+ nav{gap:15px;flex-wrap:wrap;justify-content:center}nav a{font-size:11px}
+ .hero{grid-template-columns:1fr}.hero-copy{padding:65px 26px 48px;min-height:420px}
+ .hero-image{min-height:380px;max-height:440px}
+ main section{padding:62px 25px}.story,.transfer{grid-template-columns:1fr;gap:22px}
+ .gallery{grid-template-columns:1fr}.gallery figure,.gallery img{min-height:250px;max-height:420px}
+ .therapy{grid-template-columns:1fr;gap:24px}.needs{columns:1}
 }
-
-.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.photo-grid img{display:block;width:100%;height:280px;object-fit:cover;border-radius:4px;background:#e5e2d9}@media(max-width:760px){.photo-grid{grid-template-columns:1fr}.photo-grid img{height:auto;max-height:420px;object-fit:contain}}
 </style>
 </head>
 <body>
-<header>
-  <div class="logo">RARES RECOVERY</div>
-  <nav aria-label="Main navigation">
-    <a href="#story">His Story</a>
-    <a href="#now">Where Things Stand</a>
-    <a href="#repatriation">Bring Him Home</a>
-    <a href="#help">How to Help</a>
-  </nav>
-</header>
-
+<header><div class="brand">RAREȘ <span>RECOVERY</span></div><nav><a href="#story">His story</a><a href="#photos">Photos</a><a href="#treatment">Treatment</a><a href="#home">Bring him home</a></nav></header>
 <main>
 <section class="hero" style="padding:0">
-  <div class="hero-copy">
-    <div class="kicker">A journey of hope and recovery</div>
-    <h1>Help Bring Rareș Home</h1>
-    <p>After a serious accident in Bali, Rareș needs continued treatment, specialist care and a safe medical journey back to Romania.</p>
-    <a class="button" href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener noreferrer">SUPPORT RAREȘ — FIRST CAMPAIGN</a>
-    <p style="margin:18px 0 0;font-size:14px"><a href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener noreferrer" style="color:#f0d7b2">Also support the effort to bring Rareș home</a></p>
-  </div>
-  <div class="hero-photo" role="img" aria-label="Photographs of Rareș will be added here">
-    <div class="photo-placeholder">
-      <span>RAREȘ TOMACHE</span>
-      <p>His story. His recovery. The journey home.</p>
-      <small>Photographs will be added soon.</small>
-    </div>
-  </div>
-</section>
-
-<section id="story">
- <div class="container">
-  <div class="section-kicker">His story</div>
-  <h2>A life changed in a moment</h2>
-  <p class="lead">Rareș Tomache, 34, is from Suceava, Romania. He is a husband and father to a young boy. On 22 November 2025, while riding a motorcycle in Bali, Indonesia, he was involved in a serious head-on collision with a bus.</p>
-  <div class="story-grid">
-   <div>
-    <p>Rareș suffered severe injuries, including a diffuse traumatic brain injury (TBI), bifrontal subdural haematoma and right haemothorax. To save his life, doctors performed a bifrontal craniectomy to evacuate the blood clot and inserted a right chest drain.</p>
-    <p>During the critical period, he was treated in intensive care and required an induced coma, intubation, mechanical ventilation and continuous medical monitoring.</p>
-   </div>
-   <div>
-    <p>After a prolonged hospital stay, Rareș was discharged in February 2026. The effects of the brain injury mean that he still needs continuous care and specialised rehabilitation.</p>
-    <p>His wife, Agung, is his full-time caregiver while also caring for their son, Aron. The family is currently living in adapted rented accommodation in Bali, equipped for his daily care.</p>
-   </div>
-  </div>
+ <div class="hero-copy">
+  <div class="eyebrow">A family waiting to be together again</div>
+  <h1>Help bring<br>Rareș home.</h1>
+  <p>After a devastating accident in Bali, Rareș is continuing his recovery far from home. Your support can help him return safely to Romania and continue the care he needs.</p>
+  <a class="btn" href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener">Support Rareș</a>
+  <a class="secondary-link" href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener">Read the Bring Rareș Home campaign</a>
  </div>
+ <div class="hero-image"><img src="https://images.gofundme.com/yqPKJEaMC4MdsQkBOsAfXYe5Uuk%3D/1200x900/https%3A/d2g8igdw686xgo.cloudfront.net/107639607_178828053111760_r.png" alt="Rareș with his wife Agung and their child"></div>
 </section>
-
-<section class="dark" id="now">
- <div class="container">
-  <div class="section-kicker">Current condition</div>
-  <h2>Continuing treatment in Bali</h2>
-  <p class="lead" style="color:#d4ded6">Rareș continues a rehabilitation programme in Bali. Recent neurological progress includes opening his eyes and beginning to identify objects. He has not yet regained the ability to speak.</p>
-  <div class="cards">
-   <div class="card"><h3>Secretome therapy</h3><p>Ongoing treatment, with the current recommendation to continue in Bali for an additional period.</p></div>
-   <div class="card"><h3>Magnetotherapy</h3><p>Included in his current rehabilitation programme.</p></div>
-   <div class="card"><h3>Physiotherapy</h3><p>Supporting functional and motor recovery.</p></div>
-  </div>
-  <p style="margin-top:30px;color:#d4ded6">Rareș is also being evaluated for possible participation in a clinical trial involving a new medicine for patients with traumatic brain injuries. Eligibility and continued assessments are still being reviewed in Bali.</p>
+<section id="story"><div class="wrap">
+ <div class="kicker">His story</div><h2>One moment changed everything.</h2>
+ <p class="intro">Rareș Tomache, 34, is from Suceava, Romania. He is a husband and father. On 22 November 2025, while in Bali, Indonesia, he was involved in a serious motorcycle collision with a bus.</p>
+ <div class="story">
+  <div><p>Rareș suffered a severe traumatic brain injury, a bifrontal subdural haematoma and a right haemothorax. Doctors performed emergency brain surgery — a bifrontal craniectomy and clot evacuation — and inserted a right chest drain.</p><p>He spent a prolonged period in intensive care, requiring an induced coma, intubation, mechanical ventilation and continuous monitoring.</p></div>
+  <div><p>After a long hospital stay, he was discharged in February 2026. He continues to need daily care and specialised rehabilitation. His wife, Agung, is his full-time caregiver while also looking after their young son, Aron.</p><p>The family is living in adapted rented accommodation in Bali, with a hospital bed and equipment needed for his care.</p></div>
  </div>
-</section>
-
-<section id="repatriation">
- <div class="container">
-  <div class="section-kicker">The journey home</div>
-  <h2>A safe medical repatriation to Romania</h2>
-  <p class="lead">Returning to Romania must be organised as a specialised medical transfer, with an appropriate medical team, equipment and careful planning. The timing will depend on medical recommendations and confirmation that the journey is safe for Rareș.</p>
-  <div class="amount">≈ €33,000</div>
-  <p class="lead" style="font-size:16px">Current estimated cost of the medical air transfer. The amount may decrease depending on Rareș's condition and a reassessment of the transport requirements.</p>
-  <h3 style="font-size:25px;color:var(--dark);margin-top:35px">Recovery needs after his return</h3>
-  <ul class="needs">
-   <li>Speech and language therapy</li>
-   <li>Physiotherapy and kinesitherapy</li>
-   <li>Occupational therapy</li>
-   <li>Regular neurological monitoring</li>
-  </ul>
+</div></section>
+<section class="photo-section" id="photos"><div class="wrap">
+ <div class="kicker">A glimpse of his journey</div><h2>Rareș and the people beside him.</h2>
+ <div class="gallery">
+  <figure><img src="https://d2g8igdw686xgo.cloudfront.net/97132951_1763982914145508_r.webp" alt="Rareș receiving hospital care after the accident" loading="lazy"></figure>
+  <figure><img src="https://d2g8igdw686xgo.cloudfront.net/97132951_1794308185584171_r.webp" alt="Rareș during his recovery, with Agung beside him" loading="lazy"></figure>
  </div>
-</section>
-
-<section class="callout" id="help">
- <div class="container">
-  <div class="section-kicker">How donations help</div>
-  <h2>Help Rareș continue his recovery</h2>
-  <p>Support is needed for the remaining hospital debt in Bali, current therapies and clinical-trial assessments, adapted accommodation and daily care, medical repatriation, and specialised rehabilitation in Romania.</p>
-  <a class="button" href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener noreferrer">DONATE — FIRST CAMPAIGN</a>
-  <p style="margin:18px 0 0"><a href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener noreferrer">Support the separate Bring Rareș Home campaign</a></p>
-  <p class="note">The medical transfer estimate and timing are subject to reassessment and medical clearance. Please use the official fundraisers for contributions.</p>
+ <p class="caption">Photographs from Rareș's original fundraising campaign.</p>
+</div></section>
+<section class="dark" id="treatment"><div class="wrap">
+ <div class="kicker">Where things stand</div><h2>Recovery is still a daily effort.</h2>
+ <p class="intro">Rareș continues treatment and rehabilitation in Bali. He has shown encouraging signs, including opening his eyes and identifying objects. He has not yet regained speech.</p>
+ <div class="therapy">
+  <article><h3>Secretome therapy</h3><p>Current medical advice is to continue this treatment in Bali for an additional period.</p></article>
+  <article><h3>Magnetotherapy</h3><p>Part of the rehabilitation programme currently being carried out in Bali.</p></article>
+  <article><h3>Physiotherapy</h3><p>Ongoing work to support movement and functional recovery.</p></article>
  </div>
-</section>
-
-<section id="photos">
- <div class="container">
-  <div class="section-kicker">Rareș and his family</div>
-  <h2>Moments from Rareș's journey</h2>
-  <div class="photo-grid">
-   <img src="https://images.gofundme.com/TmSwM0oScyDzl2avBc89Zml7waM%3D/1200x900/https%3A/d2g8igdw686xgo.cloudfront.net/97132951_1763982971924877_r.png" alt="Photo from Rareș's original fundraiser" loading="lazy">
-   <img src="https://d2g8igdw686xgo.cloudfront.net/97132951_1763982914489003_r.JPG" alt="Photo from Rareș's original fundraiser" loading="lazy">
-   <img src="https://d2g8igdw686xgo.cloudfront.net/97132951_1763982914145508_r.JPG" alt="Photo from Rareș's original fundraiser" loading="lazy">
-  </div>
-  <p class="note">Photographs displayed from the original public fundraising campaign.</p>
- </div>
-</section>
-
+ <div class="trial">Rareș is also being evaluated for a clinical trial involving a new medicine for traumatic brain injury patients. His eligibility has not yet been confirmed.</div>
+</div></section>
+<section id="home"><div class="wrap transfer">
+ <div><div class="kicker">The next essential step</div><h2>Bring him safely back to Romania.</h2>
+ <p class="intro" style="font-size:18px">Rareș needs a specialised medical transfer by air ambulance, with an experienced medical team and appropriate equipment. The timing depends on his doctors confirming that he is fit to travel.</p>
+ <h3 style="font:25px Georgia,serif">The road ahead in Romania</h3>
+ <ul class="needs"><li>Speech and language therapy</li><li>Physiotherapy and kinesitherapy</li><li>Occupational therapy</li><li>Neurological monitoring</li></ul></div>
+ <div class="estimate"><strong>≈ €33,000</strong><span>Estimated cost of medical repatriation. The final amount may change after medical assessment.</span></div>
+</div></section>
+<section class="donate"><div class="wrap"><div class="kicker">Your help matters</div><h2>Help Rareș get home.</h2>
+ <p>Donations support the remaining hospital debt in Bali, current therapies and assessments, adapted accommodation and daily care, medical repatriation, and specialised rehabilitation in Romania.</p>
+ <a class="btn" href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener">Donate to the original campaign</a>
+ <a class="btn" href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener">Help bring Rareș home</a>
+</div></section>
 </main>
-
-<footer>
- <p><strong>RARES RECOVERY</strong></p>
- <p>A humanitarian project supporting Rareș Tomache and his family.</p>
- <p><a href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener noreferrer">First campaign — accident and recovery</a></p>
- <p><a href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener noreferrer">Second campaign — bringing Rareș home</a></p>
- <p>Every contribution matters.</p>
-</footer>
-</body>
-</html>
+<footer><p><strong>RAREȘ RECOVERY</strong></p><p>A humanitarian effort for Rareș Tomache and his family.</p><p><a href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash">Original campaign</a> &nbsp;·&nbsp; <a href="https://www.gofundme.com/f/help-bring-rares-home">Bring Rareș Home</a></p></footer>
+</body></html>
