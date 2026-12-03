@@ -265,6 +265,10 @@ footer a{color:#e5c99f}
  .gofundme-card img{height:210px}
 }
 
+
+.lang-switch button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 20px;font-size:12px;font-weight:800;letter-spacing:.5px}
+.lang-switch .flag{font-size:23px;line-height:1;display:inline-block}
+@media(max-width:780px){.lang-switch button{min-height:50px;gap:7px}.lang-switch .flag{font-size:22px}}
 </style>
 </head>
 <body>
@@ -282,7 +286,7 @@ footer a{color:#e5c99f}
 </section>
 <div class="language-prompt" aria-label="Language selection">
  <p>Want to read this page in Romanian?</p>
- <div class="lang-switch"><button type="button" id="lang-en" class="active">ENGLISH</button><button type="button" id="lang-ro">VARIANTA ÎN ROMÂNĂ</button></div>
+ <div class="lang-switch"><button type="button" id="lang-en" class="active" aria-label="English"><span class="flag" aria-hidden="true">🇬🇧</span><span>ENGLISH</span></button><button type="button" id="lang-ro" aria-label="Română"><span class="flag" aria-hidden="true">🇷🇴</span><span>ROMÂNĂ</span></button></div>
 </div>
 <section class="top-support" id="top-support">
  <div class="top-support-inner">
