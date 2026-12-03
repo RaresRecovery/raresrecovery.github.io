@@ -56,9 +56,9 @@ h2{font-size:clamp(34px,4.2vw,52px);line-height:1.12;margin:12px 0 24px;color:va
 .story{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:34px;color:#56635a}
 .story p{margin:0 0 18px}
 .photo-section{background:var(--paper)}
-.gallery{display:grid;grid-template-columns:1fr;gap:18px;margin-top:34px;align-items:center}
-.gallery figure{width:min(760px,100%);margin:0 auto;overflow:hidden;background:#e8e4da}
-.gallery img{width:100%;height:auto;max-height:680px;object-fit:contain}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:34px;align-items:stretch}
+.gallery figure{width:100%;margin:0;overflow:hidden;background:#e8e4da;display:flex;align-items:center;justify-content:center;min-height:220px}
+.gallery img{width:100%;height:100%;max-height:480px;object-fit:contain}
 .caption{font-size:12px;color:var(--muted);margin-top:12px}
 .dark{background:var(--ink);color:#e9eee9}
 .dark h2{color:#fff}.dark .kicker{color:#dfc092}
@@ -127,11 +127,14 @@ footer a{color:#e0c49a;text-decoration:none}
  </div>
 </div></section>
 <section class="photo-section" id="photos"><div class="wrap">
- <div class="kicker">A glimpse of his journey</div><h2>Rareș and the people beside him.</h2>
+ <div class="kicker">A glimpse of his journey</div><h2>Moments from Rareș’s recovery.</h2>
+ <p class="intro">Recovery after a severe brain injury takes time, daily care and sustained rehabilitation. Since leaving hospital in February 2026, Rareș has continued that work in Bali, supported by his wife and the people caring for him. These photographs offer a small, personal glimpse of his journey.</p>
  <div class="gallery">
-  <figure><img src="images/97132951_1794308185584171_r.png" alt="Rareș resting in a hospital bed during his recovery" loading="lazy"></figure>
+  <figure><img src="images/97132951_1794308185584171_r.png" alt="Rareș during his recovery in Bali" loading="lazy"></figure>
+  <figure><img src="images/97132951_1763982914145508_r.jfif" alt="A personal photograph from Rareș’s journey" loading="lazy"></figure>
+  <figure><img src="images/A921733D-4D65-4889-BEAC-3574FFE10CBD.jpg" alt="Rareș and a moment from his recovery journey" loading="lazy"></figure>
  </div>
- <p class="caption">A personal photograph from Rareș&#39;s recovery journey.</p>
+ <p class="caption">Every photograph is a real moment from Rareș’s life and recovery. His progress continues through daily care and specialised treatment.</p>
 </div></section>
 <section class="dark" id="treatment"><div class="wrap">
  <div class="kicker">Where things stand</div><h2>Recovery is still a daily effort.</h2>
