@@ -60,6 +60,17 @@ h2{font-size:clamp(34px,4.2vw,52px);line-height:1.12;margin:12px 0 24px;color:va
 .gallery figure{width:100%;margin:0;overflow:hidden;background:#e8e4da;display:flex;align-items:center;justify-content:center;min-height:220px}
 .gallery img{width:100%;height:100%;max-height:480px;object-fit:contain}
 .caption{font-size:12px;color:var(--muted);margin-top:12px}
+.instagram-moments{margin-top:58px;padding-top:36px;border-top:1px solid var(--line)}
+.instagram-heading{max-width:760px;margin:0 auto 24px;text-align:center}
+.instagram-heading h3{font-size:32px;margin:8px 0 10px}
+.instagram-heading p{color:#59665d;margin:0}
+.instagram-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.instagram-post{min-width:0;background:#f6f3ec;padding:12px;border:1px solid var(--line);overflow:hidden}
+.instagram-post blockquote{margin:0 auto!important;min-width:0!important;max-width:100%!important;width:100%!important}
+.instagram-post>a{display:block;text-align:center;color:#6b5639;font-size:12px;margin:8px 0 2px}
+.instagram-featured{border:2px solid var(--gold);background:#f1eadc}
+.featured-label{text-align:center;color:var(--forest);font-size:12px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:7px 4px 12px}
+@media(max-width:780px){.instagram-grid{grid-template-columns:1fr;max-width:520px;margin:auto}.instagram-heading h3{font-size:27px}}
 .dark{background:var(--ink);color:#e9eee9}
 .dark h2{color:#fff}.dark .kicker{color:#dfc092}
 .dark .intro{color:#d3ddd5}
@@ -136,7 +147,16 @@ footer a{color:#e0c49a;text-decoration:none}
   <figure><img src="images/A921733D-4D65-4889-BEAC-3574FFE10CBD.jpg" alt="Rareș and a moment from his recovery journey" loading="lazy"></figure>
  </div>
  <p class="caption">Every photograph is a real moment from Rareș’s life and recovery. His progress continues through daily care and specialised treatment.</p>
+ <div class="instagram-moments">
+  <div class="instagram-heading"><div class="kicker" id="instagram-kicker">Shared by Waiting With You</div><h3 id="instagram-title">More moments from Rareș’s life</h3><p id="instagram-intro">These posts were shared by the people documenting Rareș’s journey. The final post is a particularly meaningful moment with his son.</p></div>
+  <div class="instagram-grid">
+   <div class="instagram-post"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfD-JYNvgLc/" data-instgrm-version="14"></blockquote><a href="https://www.instagram.com/p/DfD-JYNvgLc/" target="_blank" rel="noopener">View original Instagram post</a></div>
+   <div class="instagram-post"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/De0lvrbB731/" data-instgrm-version="14"></blockquote><a href="https://www.instagram.com/p/De0lvrbB731/" target="_blank" rel="noopener">View original Instagram post</a></div>
+   <div class="instagram-post instagram-featured"><div class="featured-label" id="instagram-featured-label">A special moment with his son</div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Def8axQNhlj/" data-instgrm-version="14"></blockquote><a href="https://www.instagram.com/p/Def8axQNhlj/" target="_blank" rel="noopener">View original Instagram post</a></div>
+  </div>
+ </div>
 </div></section>
+<script async src="https://www.instagram.com/embed.js"></script>
 <section class="dark" id="treatment"><div class="wrap">
  <div class="kicker">Where things stand</div><h2>Recovery is still a daily effort.</h2>
  <p class="intro">Rareș continues treatment and rehabilitation in Bali. He has shown encouraging signs, including opening his eyes and identifying objects. He has not yet regained speech.</p>
@@ -186,7 +206,7 @@ ro:[
 [".story div:first-child p:last-child","A petrecut o perioadă îndelungată la terapie intensivă, necesitând comă indusă, intubație, ventilație mecanică și monitorizare continuă."],
 [".story div:last-child p:first-child","După o spitalizare îndelungată, a fost externat în februarie 2026. Are în continuare nevoie de îngrijire zilnică și recuperare specializată. Soția sa, Agung, îi este îngrijitor permanent și are grijă, în același timp, de fiul lor, Aron."],
 [".story div:last-child p:last-child","Familia locuiește cu chirie într-un spațiu adaptat nevoilor sale, în Bali, dotat cu pat de spital și echipamentele necesare îngrijirii."],
-["#photos .kicker","O privire asupra drumului său"],["#photos h2","Momente din recuperarea lui Rareș."],["#photos .intro","Recuperarea după un traumatism cranio-cerebral sever cere timp, îngrijire zilnică și tratament specializat susținut. După externarea din februarie 2026, Rareș și-a continuat recuperarea în Bali, cu sprijinul soției și al celor care îl îngrijesc. Aceste fotografii surprind câteva momente personale din acest drum."],[".caption","Fiecare fotografie surprinde un moment real din viața și recuperarea lui Rareș. Progresul continuă prin îngrijire zilnică și tratament specializat."],
+["#photos .kicker","O privire asupra drumului său"],["#photos h2","Momente din recuperarea lui Rareș."],["#photos .intro","Recuperarea după un traumatism cranio-cerebral sever cere timp, îngrijire zilnică și tratament specializat susținut. După externarea din februarie 2026, Rareș și-a continuat recuperarea în Bali, cu sprijinul soției și al celor care îl îngrijesc. Aceste fotografii surprind câteva momente personale din acest drum."],[".caption","Fiecare fotografie surprinde un moment real din viața și recuperarea lui Rareș. Progresul continuă prin îngrijire zilnică și tratament specializat."],["#instagram-kicker","Distribuite de Waiting With You"],["#instagram-title","Alte momente din viața lui Rareș"],["#instagram-intro","Aceste postări au fost distribuite de cei care documentează drumul lui Rareș. Ultima postare surprinde un moment deosebit de important alături de fiul său."],["#instagram-featured-label","Un moment special alături de fiul său"],
 ["#treatment .kicker","Situația actuală"],["#treatment h2","Recuperarea este un efort de zi cu zi."],
 ["#treatment .intro","Rareș continuă tratamentul și recuperarea în Bali. A dat semne încurajatoare, inclusiv deschiderea ochilor și identificarea obiectelor. Nu și-a recăpătat încă vorbirea."],
 [".therapy article:nth-child(1) h3","Terapie cu secretom"],[".therapy article:nth-child(1) p","Recomandarea medicală actuală este continuarea acestui tratament în Bali pentru o perioadă suplimentară."],
@@ -216,7 +236,7 @@ en:[
 [".story div:first-child p:last-child","He spent a prolonged period in intensive care, requiring an induced coma, intubation, mechanical ventilation and continuous monitoring."],
 [".story div:last-child p:first-child","After a long hospital stay, he was discharged in February 2026. He continues to need daily care and specialised rehabilitation. His wife, Agung, is his full-time caregiver while also looking after their young son, Aron."],
 [".story div:last-child p:last-child","The family is living in adapted rented accommodation in Bali, with a hospital bed and equipment needed for his care."],
-["#photos .kicker","A glimpse of his journey"],["#photos h2","Moments from Rareș’s recovery."],["#photos .intro","Recovery after a severe brain injury takes time, daily care and sustained rehabilitation. Since leaving hospital in February 2026, Rareș has continued that work in Bali, supported by his wife and the people caring for him. These photographs offer a small, personal glimpse of his journey."],[".caption","A personal photograph from Rareș's recovery journey."],
+["#photos .kicker","A glimpse of his journey"],["#photos h2","Moments from Rareș’s recovery."],["#photos .intro","Recovery after a severe brain injury takes time, daily care and sustained rehabilitation. Since leaving hospital in February 2026, Rareș has continued that work in Bali, supported by his wife and the people caring for him. These photographs offer a small, personal glimpse of his journey."],[".caption","A personal photograph from Rareș's recovery journey."],["#instagram-kicker","Shared by Waiting With You"],["#instagram-title","More moments from Rareș’s life"],["#instagram-intro","These posts were shared by the people documenting Rareș’s journey. The final post is a particularly meaningful moment with his son."],["#instagram-featured-label","A special moment with his son"],
 ["#treatment .kicker","Where things stand"],["#treatment h2","Recovery is still a daily effort."],
 ["#treatment .intro","Rareș continues treatment and rehabilitation in Bali. He has shown encouraging signs, including opening his eyes and identifying objects. He has not yet regained speech."],
 [".therapy article:nth-child(1) h3","Secretome therapy"],[".therapy article:nth-child(1) p","Current medical advice is to continue this treatment in Bali for an additional period."],
