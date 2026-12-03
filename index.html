@@ -33,10 +33,9 @@ h2{font-size:clamp(34px,4.2vw,52px);line-height:1.12;margin:12px 0 24px;color:va
 .story{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:34px;color:#56635a}
 .story p{margin:0 0 18px}
 .photo-section{background:var(--paper)}
-.gallery{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin-top:34px;align-items:stretch}
-.gallery figure{margin:0;overflow:hidden;background:#e8e4da;min-height:300px}
-.gallery img{width:100%;height:100%;min-height:300px;object-fit:cover}
-.gallery figure:first-child img{object-position:center 42%}
+.gallery{display:grid;grid-template-columns:1fr;gap:18px;margin-top:34px;align-items:center}
+.gallery figure{width:min(760px,100%);margin:0 auto;overflow:hidden;background:#e8e4da}
+.gallery img{width:100%;height:auto;max-height:680px;object-fit:contain}
 .caption{font-size:12px;color:var(--muted);margin-top:12px}
 .dark{background:var(--ink);color:#e9eee9}
 .dark h2{color:#fff}.dark .kicker{color:#dfc092}
@@ -61,7 +60,7 @@ footer a{color:#e0c49a;text-decoration:none}
  .hero{grid-template-columns:1fr}.hero-copy{padding:65px 26px 48px;min-height:420px}
  .hero-image{min-height:380px;max-height:440px}
  main section{padding:62px 25px}.story,.transfer{grid-template-columns:1fr;gap:22px}
- .gallery{grid-template-columns:1fr}.gallery figure,.gallery img{min-height:250px;max-height:420px}
+ .gallery{grid-template-columns:1fr}.gallery figure{min-height:0}.gallery img{min-height:0;max-height:560px}
  .therapy{grid-template-columns:1fr;gap:24px}.needs{columns:1}
 }
 </style>
@@ -77,7 +76,7 @@ footer a{color:#e0c49a;text-decoration:none}
   <a class="btn" href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener">Support Rareș</a>
   <a class="secondary-link" href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener">Read the Bring Rareș Home campaign</a>
  </div>
- <div class="hero-image"><img src="https://images.gofundme.com/TmSwM0oScyDzl2avBc89Zml7waM%3D/1200x900/https%3A/d2g8igdw686xgo.cloudfront.net/97132951_1763982971924877_r.png" alt="Rareș with his wife Agung and their child"></div>
+ <div class="hero-image"><img src="images/A921733D-4D65-4889-BEAC-3574FFE10CBD.jpg" alt="Rareș seated in a wheelchair during a clinical assessment, with two members of the medical team"></div>
 </section>
 <section id="story"><div class="wrap">
  <div class="kicker">His story</div><h2>One moment changed everything.</h2>
@@ -90,10 +89,9 @@ footer a{color:#e0c49a;text-decoration:none}
 <section class="photo-section" id="photos"><div class="wrap">
  <div class="kicker">A glimpse of his journey</div><h2>Rareș and the people beside him.</h2>
  <div class="gallery">
-  <figure><img src="https://d2g8igdw686xgo.cloudfront.net/97132951_1763982914145508_r.JPG" alt="Rareș receiving hospital care after the accident" loading="lazy"></figure>
-  <figure><img src="https://d2g8igdw686xgo.cloudfront.net/97132951_1763982914489003_r.JPG" alt="Rareș during his recovery, with Agung beside him" loading="lazy"></figure>
+  <figure><img src="images/97132951_1794308185584171_r.png" alt="Rareș resting in a hospital bed during his recovery" loading="lazy"></figure>
  </div>
- <p class="caption">Photographs from Rareș's original fundraising campaign.</p>
+ <p class="caption">A personal photograph from Rareș&#39;s recovery journey.</p>
 </div></section>
 <section class="dark" id="treatment"><div class="wrap">
  <div class="kicker">Where things stand</div><h2>Recovery is still a daily effort.</h2>
