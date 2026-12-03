@@ -291,10 +291,10 @@ header nav{gap:clamp(10px,1.5vw,22px);flex-wrap:wrap}
 header nav a{font-size:clamp(13px,1.05vw,15px);font-weight:700;line-height:1.35}
 @media(max-width:780px){header nav{gap:9px 16px}header nav a{font-size:13px}}
 @media(max-width:420px){header nav{gap:8px 12px}header nav a{font-size:12px}}
-</style>
+\n/* Corporate support section */\n.corporate-section{background:#fff;padding:clamp(58px,7vw,88px) clamp(22px,7vw,100px);border-bottom:1px solid var(--line)}\n.corporate-inner{max-width:1080px}.corporate-inner>h2{max-width:760px}.corporate-lead{max-width:820px;font:19px/1.7 Georgia,serif;color:#52666b}.corporate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:32px 0 26px}.corporate-grid article{background:#f5f8f6;border:1px solid #dfe8e4;border-radius:8px;padding:22px}.corporate-number{font-size:11px;font-weight:800;letter-spacing:1.5px;color:#a17b48}.corporate-grid h3{font:23px/1.2 Georgia,serif;color:#214b52;margin:10px 0}.corporate-grid p{font-size:14px;line-height:1.7;color:#5b6d70;margin:0}.corporate-footer{border-top:1px solid var(--line);padding-top:22px}.corporate-footer>p{font-size:13px;line-height:1.7;color:#607078;max-width:900px}.corporate-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px}.corporate-secondary{font-size:12px;font-weight:700;color:#214b52;text-underline-offset:4px}@media(max-width:760px){.corporate-grid{grid-template-columns:1fr}.corporate-grid article{padding:19px}.corporate-actions{align-items:stretch;flex-direction:column}.corporate-actions .btn{text-align:center}}\n</style>
 </head>
 <body>
-<header><a class="brand" href="/" aria-label="Rares Recovery — Home">RAREȘ <span>RECOVERY</span></a><nav><a href="#story" id="nav-story">His story</a><a href="#journey" id="nav-journey">Journey</a><a href="#updates" id="nav-updates">Updates</a><a href="#photos" id="nav-photos">Photos</a><a href="#treatment" id="nav-treatment">Treatment</a><a href="#home" id="nav-home">Bring him home</a></nav></header>
+<header><a class="brand" href="/" aria-label="Rares Recovery — Home">RAREȘ <span>RECOVERY</span></a><nav><a href="#story" id="nav-story">His story</a><a href="#journey" id="nav-journey">Journey</a><a href="#updates" id="nav-updates">Updates</a><a href="#photos" id="nav-photos">Photos</a><a href="#treatment" id="nav-treatment">Treatment</a><a href="#home" id="nav-home">Bring him home</a><a href="#corporate-support" id="nav-corporate">Corporate support</a></nav></header>
 <main>
 <section class="hero" style="padding:0">
  <div class="hero-copy">
@@ -332,6 +332,25 @@ header nav a{font-size:clamp(13px,1.05vw,15px);font-weight:700;line-height:1.35}
  </div>
 </div></section>
 <script async src="https://www.instagram.com/embed.js"></script>
+<section class="corporate-section" id="corporate-support">
+ <div class="wrap corporate-inner">
+  <div class="kicker" id="corporate-kicker">For companies and organisations</div>
+  <h2 id="corporate-title">Help Rareș get one step closer to home.</h2>
+  <p class="corporate-lead" id="corporate-lead">We invite companies, business owners and organisations to support Rareș’s medical recovery and his safe transfer from Bali to Romania.</p>
+  <div class="corporate-grid">
+   <article><span class="corporate-number">01</span><h3 id="corporate-card-title-1">Support the medical transfer</h3><p id="corporate-card-text-1">The estimated cost of the medical air ambulance transfer is approximately €33,000. A contribution of any size can help move this essential step forward.</p></article>
+   <article><span class="corporate-number">02</span><h3 id="corporate-card-title-2">Help fund ongoing treatment</h3><p id="corporate-card-text-2">Secretome therapy and magnetotherapy are estimated together at IDR 200,000,000. The family also faces substantial weekly costs for care and essential needs.</p></article>
+   <article><span class="corporate-number">03</span><h3 id="corporate-card-title-3">Offer practical support</h3><p id="corporate-card-text-3">Companies may also be able to help through relevant services, medical transport expertise, equipment or other in-kind support.</p></article>
+  </div>
+  <div class="corporate-footer">
+   <p id="corporate-footer-text">Every offer will be discussed individually. We can share the campaign information and supporting details with interested companies. Any formal sponsorship or donation arrangement will be agreed separately and subject to the applicable requirements.</p>
+   <div class="corporate-actions">
+    <a class="btn" href="https://www.instagram.com/waitingwithyou__/" target="_blank" rel="noopener" id="corporate-contact">Discuss corporate support</a>
+    <a class="corporate-secondary" href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener" id="corporate-campaign">View Bring Rareș Home campaign</a>
+   </div>
+  </div>
+ </div>
+</section>
 <section class="top-support" id="top-support">
  <div class="top-support-inner">
   <div class="top-support-head">
@@ -551,6 +570,36 @@ en:[
 function setLanguage(lang){
  const entries=copy[lang]||copy.en;
  entries.forEach(([selector,value])=>{const el=document.querySelector(selector);if(el)el.innerHTML=value;});
+ const corporateText=lang==="ro"?{
+  "#nav-corporate":"Sprijin din partea companiilor",
+  "#corporate-kicker":"Pentru companii și organizații",
+  "#corporate-title":"Ajută-l pe Rareș să fie cu un pas mai aproape de casă.",
+  "#corporate-lead":"Invităm companiile, antreprenorii și organizațiile să susțină recuperarea medicală a lui Rareș și transferul său în siguranță din Bali în România.",
+  "#corporate-card-title-1":"Sprijină transferul medical",
+  "#corporate-card-text-1":"Costul estimativ al transferului cu avion-ambulanță este de aproximativ 33.000 €. Orice contribuție poate ajuta la realizarea acestui pas esențial.",
+  "#corporate-card-title-2":"Ajută la finanțarea tratamentului",
+  "#corporate-card-text-2":"Terapia cu secretom și magnetoterapia sunt estimate împreună la 200.000.000 IDR. Familia are și cheltuieli săptămânale importante pentru îngrijire și lucrurile esențiale.",
+  "#corporate-card-title-3":"Oferă sprijin practic",
+  "#corporate-card-text-3":"Companiile pot contribui și prin servicii relevante, expertiză în transport medical, echipamente sau alte forme de sprijin în natură.",
+  "#corporate-footer-text":"Fiecare propunere va fi discutată individual. Putem transmite companiilor interesate informațiile campaniei și documentele justificative disponibile. Orice contract de sponsorizare sau altă formă formală de contribuție va fi stabilită separat, cu respectarea cerințelor aplicabile.",
+  "#corporate-contact":"Discută despre sprijinul companiei",
+  "#corporate-campaign":"Vezi campania Adu-l pe Rareș acasă"
+ }:{
+  "#nav-corporate":"Corporate support",
+  "#corporate-kicker":"For companies and organisations",
+  "#corporate-title":"Help Rareș get one step closer to home.",
+  "#corporate-lead":"We invite companies, business owners and organisations to support Rareș’s medical recovery and his safe transfer from Bali to Romania.",
+  "#corporate-card-title-1":"Support the medical transfer",
+  "#corporate-card-text-1":"The estimated cost of the medical air ambulance transfer is approximately €33,000. A contribution of any size can help move this essential step forward.",
+  "#corporate-card-title-2":"Help fund ongoing treatment",
+  "#corporate-card-text-2":"Secretome therapy and magnetotherapy are estimated together at IDR 200,000,000. The family also faces substantial weekly costs for care and essential needs.",
+  "#corporate-card-title-3":"Offer practical support",
+  "#corporate-card-text-3":"Companies may also be able to help through relevant services, medical transport expertise, equipment or other in-kind support.",
+  "#corporate-footer-text":"Every offer will be discussed individually. We can share the campaign information and supporting details with interested companies. Any formal sponsorship or donation arrangement will be agreed separately and subject to the applicable requirements.",
+  "#corporate-contact":"Discuss corporate support",
+  "#corporate-campaign":"View Bring Rareș Home campaign"
+ };
+ Object.entries(corporateText).forEach(([selector,value])=>{const el=document.querySelector(selector);if(el)el.textContent=value;});
  document.documentElement.lang=lang;
  document.title=lang==="ro"?"Rareș Tomache | Ajută-l să ajungă acasă":"Rareș Tomache | Help Bring Him Home";
  document.querySelector('meta[name="description"]').content=lang==="ro"?"Urmărește recuperarea lui Rareș Tomache și ajută-l să se întoarcă în siguranță acasă, în România.":"Follow Rareș Tomache's recovery journey and help bring him safely home to Romania.";
