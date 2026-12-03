@@ -269,6 +269,14 @@ footer a{color:#e5c99f}
 .lang-switch button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 20px;font-size:12px;font-weight:800;letter-spacing:.5px}
 .lang-switch .flag{font-size:23px;line-height:1;display:inline-block}
 @media(max-width:780px){.lang-switch button{min-height:50px;gap:7px}.lang-switch .flag{font-size:22px}}
+
+/* Treatment cost panel follows the same two-column layout as medical transport. */
+.treatment-layout{grid-template-columns:1fr .75fr;gap:50px;align-items:center}
+.treatment-layout .therapy{grid-template-columns:1fr;gap:18px;margin-top:30px}
+.treatment-estimate strong{font-size:clamp(29px,3.5vw,44px);white-space:nowrap}
+.treatment-estimate .kicker{color:#607078;margin-bottom:12px}
+.treatment-estimate .estimate-note{font-size:12px;line-height:1.6;color:#607078;margin:16px 0 0}
+@media(max-width:760px){.treatment-layout{grid-template-columns:1fr;gap:22px}.treatment-estimate strong{font-size:clamp(30px,8vw,42px)}}
 </style>
 </head>
 <body>
@@ -386,14 +394,24 @@ footer a{color:#e5c99f}
 </div></section>
 <script async src="https://www.instagram.com/embed.js"></script>
 <section class="dark" id="treatment"><div class="wrap">
- <div class="kicker">Where things stand</div><h2>Recovery is still a daily effort.</h2>
- <p class="intro">Rareș continues treatment and rehabilitation in Bali. He has shown encouraging signs, including opening his eyes and identifying objects. He has not yet regained speech.</p>
- <div class="therapy">
-  <article><h3>Secretome therapy</h3><p>Current medical advice is to continue this treatment in Bali for an additional period.</p></article>
-  <article><h3>Magnetotherapy</h3><p>Part of the rehabilitation programme currently being carried out in Bali.</p></article>
-  <article><h3>Physiotherapy</h3><p>Ongoing work to support movement and functional recovery.</p></article>
+ <div class="transfer treatment-layout">
+  <div>
+   <div class="kicker">Where things stand</div><h2>Recovery is still a daily effort.</h2>
+   <p class="intro">Rareș continues treatment and rehabilitation in Bali. He has begun producing words intermittently and repeating words he hears, but his speech is not yet consistent.</p>
+   <div class="therapy">
+    <article><h3>Secretome therapy</h3><p>Current medical advice is to continue this treatment in Bali for an additional period.</p></article>
+    <article><h3>Magnetotherapy</h3><p>Part of the rehabilitation programme currently being carried out in Bali.</p></article>
+    <article><h3>Physiotherapy</h3><p>Ongoing work to support movement and functional recovery.</p></article>
+   </div>
+  </div>
+  <div class="estimate treatment-estimate">
+   <div class="kicker" id="treatment-cost-kicker">Estimated cost of treatment</div>
+   <strong>200,000,000 IDR</strong>
+   <span id="treatment-cost-converted">Approximately €10,020 / US$10,868</span>
+   <p class="estimate-note">Combined estimated cost of Secretome therapy and magnetotherapy. Currency conversions are indicative, based on rates dated 3 December 2026, and may change.</p>
+  </div>
  </div>
- <div class="trial"><strong>The cost of treatment:</strong> Secretome therapy and magnetotherapy together cost approximately <strong>IDR 200,000,000</strong> (about <strong>€10,020</strong> / <strong>US$10,868</strong>, using indicative exchange rates on 3 December 2026). Secretome injections cost €300 each, and Rareș needs two injections every week (€600 per week). Magnetotherapy is also expensive. Together with accommodation, daily care, medication, medical consultations and other essentials, the family's total weekly expenses are very high and cannot be sustained without help. Currency conversions are approximate and may change with exchange rates. Rareș is also being evaluated for a clinical trial involving a new medicine for traumatic brain injury patients. His eligibility has not yet been confirmed.</div>
+ <div class="trial"><strong>The ongoing costs:</strong> Secretome injections cost €300 each, and Rareș needs two injections every week (€600 per week). Magnetotherapy is also expensive. Together with accommodation, daily care, medication, medical consultations and other essentials, the family's total weekly expenses are very high and cannot be sustained without help. Rareș is also being evaluated for a clinical trial involving a new medicine for traumatic brain injury patients. His eligibility has not yet been confirmed.</div>
 </div></section>
 <section id="home"><div class="wrap transfer">
  <div><div class="kicker">The next essential step</div><h2>Bring him safely back to Romania.</h2>
@@ -452,7 +470,7 @@ ro:[
 [".story div:last-child p:first-child","După o spitalizare îndelungată, a fost externat în februarie 2026. Are în continuare nevoie de îngrijire zilnică și recuperare specializată. Soția sa, Agung, îi este îngrijitor permanent și are grijă, în același timp, de fiul lor, Aron."],
 [".story div:last-child p:last-child","Familia locuiește cu chirie într-un spațiu adaptat nevoilor sale, în Bali, dotat cu pat de spital și echipamentele necesare îngrijirii."],
 ["#updates .kicker","Noutăți despre recuperare"],["#updates-title","Pași mici. Progrese importante."],["#updates-intro","Vom adăuga aici momente noi pe măsură ce Rareș își continuă recuperarea. Fiecare actualizare consemnează un pas real înainte, oricât de mic."],["#update-tag-1","Progres recent"],["#update-title-1","A cântat și a fredonat"],["#update-text-1","Rareș a cântat și a fredonat melodii — momente încurajatoare pe măsură ce reia contactul cu sunetele și muzica."],["#update-tag-2","Progres recent"],["#update-title-2","Și-a poziționat mâinile pe chitară"],["#update-text-2","Și-a așezat corect mâinile pe chitară, un moment important de mișcare intenționată și implicare."],["#update-tag-3","Progres recent"],["#update-title-3","Se repoziționează singur în pat"],["#update-text-3","Rareș reușește acum să își schimbe singur poziția în pat, un pas important pentru mobilitate și independență."],["#update-tag-4","Progres recent"],["#update-title-4","Începe să rostească din nou cuvinte"],["#update-text-4","Vorbește uneori și repetă cuvintele pe care le aude. Vorbirea nu este încă constantă, dar aceste momente sunt semne importante de progres."],["#photos .kicker","O privire asupra drumului său"],["#photos h2","Momente din recuperarea lui Rareș."],["#photos .intro","Recuperarea după un traumatism cranio-cerebral sever cere timp, îngrijire zilnică și tratament specializat susținut. După externarea din februarie 2026, Rareș și-a continuat recuperarea în Bali, cu sprijinul soției și al celor care îl îngrijesc. Aceste fotografii surprind câteva momente personale din acest drum."],[".caption","Fiecare fotografie surprinde un moment real din viața și recuperarea lui Rareș. Progresul continuă prin îngrijire zilnică și tratament specializat."],["#instagram-kicker","Distribuite de Waiting With You"],["#instagram-title","Alte momente din viața lui Rareș"],["#instagram-intro","Aceste postări au fost distribuite de cei care documentează drumul lui Rareș. Ultima postare surprinde un moment deosebit de important alături de fiul său."],["#instagram-featured-label","Un moment special alături de fiul său"],
-["#treatment .kicker","Situația actuală"],["#treatment h2","Recuperarea este un efort de zi cu zi."],
+["#treatment .kicker","Situația actuală"],["#treatment h2","Recuperarea este un efort de zi cu zi."],["#treatment-cost-kicker","Cost estimativ al tratamentului"],["#treatment-cost-converted","Aproximativ 10.020 € / 10.868 USD"],[".treatment-estimate .estimate-note","Cost estimativ cumulat pentru terapia cu secretom și magnetoterapie. Conversiile valutare sunt orientative, la cursurile din 3 decembrie 2026, și se pot modifica."],
 ["#treatment .intro","Rareș continuă tratamentul și recuperarea în Bali. A început să rostească uneori cuvinte și să repete cuvintele pe care le aude, însă vorbirea nu este încă constantă."],
 [".therapy article:nth-child(1) h3","Terapie cu secretom"],[".therapy article:nth-child(1) p","Recomandarea medicală actuală este continuarea acestui tratament în Bali pentru o perioadă suplimentară."],
 [".therapy article:nth-child(2) h3","Magnetoterapie"],[".therapy article:nth-child(2) p","Face parte din programul de recuperare desfășurat în prezent în Bali."],
@@ -489,7 +507,7 @@ en:[
 [".story div:last-child p:first-child","After a long hospital stay, he was discharged in February 2026. He continues to need daily care and specialised rehabilitation. His wife, Agung, is his full-time caregiver while also looking after their young son, Aron."],
 [".story div:last-child p:last-child","The family is living in adapted rented accommodation in Bali, with a hospital bed and equipment needed for his care."],
 ["#updates .kicker","Recovery updates"],["#updates-title","Small steps. Meaningful progress."],["#updates-intro","We will add new moments here as Rareș continues his recovery. Each update records a real step forward, however small."],["#update-tag-1","Recent progress"],["#update-title-1","He has sung and hummed"],["#update-text-1","Rareș has sung and hummed melodies — encouraging moments as he continues to reconnect with sounds and music."],["#update-tag-2","Recent progress"],["#update-title-2","He positioned his hands on the guitar"],["#update-text-2","He placed his hands correctly on the guitar, showing a meaningful moment of purposeful movement and engagement."],["#update-tag-3","Recent progress"],["#update-title-3","He repositions himself in bed"],["#update-text-3","Rareș is now able to reposition himself in bed, an important step in movement and independence."],["#update-tag-4","Recent progress"],["#update-title-4","Words are beginning to come through"],["#update-text-4","He speaks intermittently and repeats words he hears. His speech is not yet consistent, but these moments are important signs of progress."],["#photos .kicker","A glimpse of his journey"],["#photos h2","Moments from Rareș’s recovery."],["#photos .intro","Recovery after a severe brain injury takes time, daily care and sustained rehabilitation. Since leaving hospital in February 2026, Rareș has continued that work in Bali, supported by his wife and the people caring for him. These photographs offer a small, personal glimpse of his journey."],[".caption","A personal photograph from Rareș's recovery journey."],["#instagram-kicker","Shared by Waiting With You"],["#instagram-title","More moments from Rareș’s life"],["#instagram-intro","These posts were shared by the people documenting Rareș’s journey. The final post is a particularly meaningful moment with his son."],["#instagram-featured-label","A special moment with his son"],
-["#treatment .kicker","Where things stand"],["#treatment h2","Recovery is still a daily effort."],
+["#treatment .kicker","Where things stand"],["#treatment h2","Recovery is still a daily effort."],["#treatment-cost-kicker","Estimated cost of treatment"],["#treatment-cost-converted","Approximately €10,020 / US$10,868"],[".treatment-estimate .estimate-note","Combined estimated cost of Secretome therapy and magnetotherapy. Currency conversions are indicative, based on rates dated 3 December 2026, and may change."],
 ["#treatment .intro","Rareș continues treatment and rehabilitation in Bali. He has begun producing words intermittently and repeating words he hears, but his speech is not yet consistent."],
 [".therapy article:nth-child(1) h3","Secretome therapy"],[".therapy article:nth-child(1) p","Current medical advice is to continue this treatment in Bali for an additional period."],
 [".therapy article:nth-child(2) h3","Magnetotherapy"],[".therapy article:nth-child(2) p","Part of the rehabilitation programme currently being carried out in Bali."],
