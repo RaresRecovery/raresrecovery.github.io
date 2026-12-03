@@ -9,6 +9,9 @@
 <meta name="description" content="Follow Rareș Tomache's recovery journey and help bring him safely home to Romania.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://raresrecovery.github.io/">
+<link rel="alternate" hreflang="en" href="https://raresrecovery.github.io/">
+<link rel="alternate" hreflang="ro" href="https://raresrecovery.github.io/ro/">
+<link rel="alternate" hreflang="x-default" href="https://raresrecovery.github.io/">
 <meta property="og:site_name" content="Rareș Recovery">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="ro_RO">
@@ -626,8 +629,8 @@ function setLanguage(lang){
  document.getElementById("instagram-link").lastChild.textContent=lang==="ro"?" URMĂREȘTE PE INSTAGRAM":" FOLLOW ON INSTAGRAM";
  document.getElementById("copy-link").textContent=lang==="ro"?"COPIAZĂ LINKUL SITE-ULUI":"COPY WEBSITE LINK";
 }
-document.getElementById("lang-en").addEventListener("click",()=>setLanguage("en"));
-document.getElementById("lang-ro").addEventListener("click",()=>setLanguage("ro"));
+document.getElementById("lang-en").addEventListener("click",()=>{window.location.href="/";});
+document.getElementById("lang-ro").addEventListener("click",()=>{window.location.href="/ro/";});
 document.getElementById("copy-link").addEventListener("click",async()=>{
  const url="https://raresrecovery.github.io/";
  const button=document.getElementById("copy-link");
