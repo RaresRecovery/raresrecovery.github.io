@@ -29,9 +29,9 @@ header{height:76px;padding:0 max(6vw,24px);display:flex;align-items:center;justi
 .language-prompt p{font:700 clamp(20px,3vw,29px) Georgia,serif;color:var(--forest);margin:0 0 16px}
 .share-strip{background:#f0ede5;padding:25px 20px;text-align:center;border-bottom:1px solid var(--line)}
 .share-strip p{font:700 21px Georgia,serif;color:var(--forest);margin:0 0 14px}
-.share-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.share-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px;margin:auto;gap:10px}
 .share-actions a,.share-actions button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 18px;border:1px solid #c9c4b8;border-radius:3px;background:#fffefa;color:var(--forest);text-decoration:none;font:800 12px Arial,sans-serif;letter-spacing:.5px;cursor:pointer}
-.share-actions a:hover,.share-actions button:hover{background:#e8e2d5}
+.share-actions a:hover,.share-actions button:hover{background:#e8e2d5}.share-actions .brand-icon{width:19px;height:19px;margin-right:9px;flex:0 0 auto}.instagram-method{text-align:center}.instagram-method .btn{display:inline-flex;align-items:center;gap:8px}
 @media(max-width:600px){.share-actions{display:grid;grid-template-columns:1fr;width:min(100%,360px);margin:auto}.share-actions a,.share-actions button{width:100%}}
 .lang-switch{display:inline-flex;gap:8px;padding:5px;border:1px solid var(--line);border-radius:4px}
 .lang-switch button{border:0;background:transparent;color:#536158;font-size:13px;font-weight:800;padding:12px 18px;cursor:pointer;border-radius:3px}
@@ -299,9 +299,9 @@ footer a{color:#e5c99f}
 <section class="share-strip" aria-label="Share this campaign">
  <p id="share-heading">Help Rareș's story reach more people</p>
  <div class="share-actions">
-  <a href="https://wa.me/?text=Help%20bring%20Rare%C8%99%20home%20%E2%80%94%20https%3A%2F%2Fraresrecovery.github.io%2F" target="_blank" rel="noopener" id="share-whatsapp"><span aria-hidden="true">🟢</span> SHARE ON WHATSAPP</a>
-  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fraresrecovery.github.io%2F" target="_blank" rel="noopener" id="share-facebook"><span aria-hidden="true">📘</span> SHARE ON FACEBOOK</a>
-  <a href="https://www.instagram.com/waitingwithyou__/" target="_blank" rel="noopener" id="instagram-link"><span aria-hidden="true">📸</span> FOLLOW ON INSTAGRAM · WAITING WITH YOU</a>
+  <a href="https://wa.me/?text=Help%20bring%20Rare%C8%99%20home%20%E2%80%94%20https%3A%2F%2Fraresrecovery.github.io%2F" target="_blank" rel="noopener" id="share-whatsapp"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a9.8 9.8 0 0 0-8.5 14.7L2 22l5.5-1.4A10 10 0 1 0 12 2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-3.2.8.9-3.1-.2-.3A8 8 0 1 1 12 19.8Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8.9-.3.1-.5 0a6.5 6.5 0 0 1-1.9-1.2 7 7 0 0 1-1.3-1.6c-.1-.2 0-.3.1-.4l.4-.5.2-.4v-.4c0-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3s-.8.8-.8 1.9.8 2.2.9 2.4a9.2 9.2 0 0 0 3.6 3.2c.5.2.9.4 1.2.5.5.2 1 .2 1.4.1.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1s-.2-.2-.4-.3Z"/></svg><span id="share-whatsapp-label">SHARE ON WHATSAPP</span></a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fraresrecovery.github.io%2F" target="_blank" rel="noopener" id="share-facebook"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.7 1.8-1.7h1.9V2.5c-.9-.1-1.9-.2-2.8-.2-2.9 0-4.9 1.8-4.9 5.1v2.1H6.3V13h3.2v9h4Z"/></svg><span id="share-facebook-label">SHARE ON FACEBOOK</span></a>
+  
   <button type="button" id="copy-link"><span aria-hidden="true">🔗</span> COPY WEBSITE LINK</button>
  </div>
 </section>
@@ -313,6 +313,7 @@ footer a{color:#e5c99f}
    <p id="top-support-intro">Every contribution helps with treatment, daily care and bringing Rareș home to Romania.</p>
   </div>
   <div class="top-support-methods">
+   <div class="top-method instagram-method"><h3>Instagram · Waiting With You</h3><p>Follow Rareș’s recovery updates and share his story.</p><a class="btn" href="https://www.instagram.com/waitingwithyou__/" target="_blank" rel="noopener" id="instagram-link"><span aria-hidden="true">◎</span> FOLLOW ON INSTAGRAM</a></div>
    <div class="top-method" style="grid-column:1/-1">
     <h3 id="top-gofundme-title">GoFundMe campaigns</h3>
     <p id="top-gofundme-desc">Choose a campaign to read its story and donate securely through GoFundMe.</p>
@@ -536,9 +537,9 @@ function setLanguage(lang){
  document.getElementById("lang-en").classList.toggle("active",lang==="en");
  document.getElementById("lang-ro").classList.toggle("active",lang==="ro");
  document.getElementById("share-heading").textContent=lang==="ro"?"Ajută povestea lui Rareș să ajungă la cât mai mulți oameni":"Help Rareș's story reach more people";
- document.getElementById("share-whatsapp").textContent=lang==="ro"?"DISTRIBUIE PE WHATSAPP":"SHARE ON WHATSAPP";
- document.getElementById("share-facebook").textContent=lang==="ro"?"DISTRIBUIE PE FACEBOOK":"SHARE ON FACEBOOK";
- document.getElementById("instagram-link").textContent=lang==="ro"?"URMĂREȘTE PE INSTAGRAM · WAITING WITH YOU":"FOLLOW ON INSTAGRAM · WAITING WITH YOU";
+ document.getElementById("share-whatsapp-label").textContent=lang==="ro"?"DISTRIBUIE PE WHATSAPP":"SHARE ON WHATSAPP";
+ document.getElementById("share-facebook-label").textContent=lang==="ro"?"DISTRIBUIE PE FACEBOOK":"SHARE ON FACEBOOK";
+ document.getElementById("instagram-link").lastChild.textContent=lang==="ro"?" URMĂREȘTE PE INSTAGRAM":" FOLLOW ON INSTAGRAM";
  document.getElementById("copy-link").textContent=lang==="ro"?"COPIAZĂ LINKUL SITE-ULUI":"COPY WEBSITE LINK";
 }
 document.getElementById("lang-en").addEventListener("click",()=>setLanguage("en"));
