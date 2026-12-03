@@ -91,6 +91,15 @@ h2{font-size:clamp(34px,4.2vw,52px);line-height:1.12;margin:12px 0 24px;color:va
 .revolut-box .handle{font-weight:800;letter-spacing:.4px;color:var(--forest);margin-bottom:16px}
 .revolut-qr{width:180px;height:180px;object-fit:contain;background:#fff;padding:8px;margin:auto}
 @media(max-width:600px){.revolut-box{grid-template-columns:1fr;text-align:center}.revolut-qr{grid-row:1;width:170px;height:170px}}
+.bank-box{margin:22px auto 0;padding:30px;background:var(--paper);border:1px solid var(--line);max-width:650px;text-align:left}
+.bank-box h3{font-size:27px;margin:0 0 8px}
+.bank-box .bank-intro{font-size:14px;color:#5d695f;margin:0 0 20px}
+.bank-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.bank-row{padding:14px 16px;background:#f6f3ec;border:1px solid var(--line)}
+.bank-row .currency{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#8b6a3e;font-weight:800}
+.bank-row .iban{display:block;margin-top:5px;font:700 14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;color:var(--forest);user-select:all}
+.bank-meta{font-size:12px;color:#69756e;margin-top:16px}
+@media(max-width:600px){.bank-box{padding:22px 16px}.bank-box h3{font-size:24px}.bank-row .iban{font-size:12px}}
 footer{background:#101b16;color:#cbd5cd;text-align:center;padding:34px 20px;font-size:12px}
 footer a{color:#e0c49a;text-decoration:none}
 @media(max-width:780px){
@@ -190,6 +199,17 @@ footer a{color:#e0c49a;text-decoration:none}
    <img class="revolut-qr" src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=8&data=https%3A%2F%2Frevolut.me%2Frodicaat9l" alt="QR code for Rodica's Revolut payment link">
   </a>
  </div>
+ <div class="bank-box" id="bank-transfer">
+  <div class="kicker" id="bank-kicker">Bank transfer · Personal account</div>
+  <h3 id="bank-title">Bank accounts in Rodica Tomache’s name</h3>
+  <p class="bank-intro" id="bank-intro">For direct bank transfers, use the account matching the currency of your donation.</p>
+  <div class="bank-grid">
+   <div class="bank-row"><span class="currency" id="bank-lei-label">RON · Romanian lei</span><span class="iban">RO36 RZBR 0000 0600 0480 4640</span></div>
+   <div class="bank-row"><span class="currency" id="bank-eur-label">EUR · Euro</span><span class="iban">RO79 RZBR 0000 0600 2951 7429</span></div>
+   <div class="bank-row"><span class="currency" id="bank-usd-label">USD · US dollars</span><span class="iban">RO50 RZBR 0000 0600 2939 2239</span></div>
+  </div>
+  <p class="bank-meta" id="bank-meta">Account holder: RODICA TOMACHE · Raiffeisen Bank</p>
+ </div>
 </div></section>
 </main>
 <footer><p><strong>RAREȘ RECOVERY</strong></p><p>A humanitarian effort for Rareș Tomache and his family.</p><p><a href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash">Original campaign</a> &nbsp;·&nbsp; <a href="https://www.gofundme.com/f/help-bring-rares-home">Bring Rareș Home</a> &nbsp;·&nbsp; <a href="https://revolut.me/rodicaat9l">Revolut for Rodica</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/waitingwithyou__/" target="_blank" rel="noopener">Instagram · Waiting With You</a></p></footer>
@@ -223,6 +243,7 @@ ro:[
 [".donate .wrap > .btn:nth-of-type(1)","Donează în campania inițială"],[".donate .wrap > .btn:nth-of-type(2)","Ajută-l pe Rareș să ajungă acasă"],
 [".revolut-box .kicker","Sprijin direct"],[".revolut-box h3","Sprijin pentru Rareș prin mama sa"],
 [".revolut-box p","Dacă preferi să trimiți o contribuție directă, poți folosi contul Revolut al Rodicăi, mama lui Rareș."],[".revolut-box .btn","Trimite prin Revolut"],
+["#bank-kicker","Transfer bancar · Cont personal"],["#bank-title","Conturile bancare ale Rodicăi Tomache"],["#bank-intro","Pentru transfer bancar direct, folosește contul corespunzător monedei donației."],["#bank-lei-label","RON · Lei"],["#bank-eur-label","EUR · Euro"],["#bank-usd-label","USD · Dolari americani"],["#bank-meta","Titular: RODICA TOMACHE · Raiffeisen Bank"],
 ["footer p:nth-child(2)","O inițiativă umanitară pentru Rareș Tomache și familia sa."]
 ],
 en:[
@@ -253,6 +274,7 @@ en:[
 [".donate .wrap > .btn:nth-of-type(1)","Donate to the original campaign"],[".donate .wrap > .btn:nth-of-type(2)","Help bring Rareș home"],
 [".revolut-box .kicker","Direct support"],[".revolut-box h3","Support Rareș through his mother"],
 [".revolut-box p","For anyone who prefers to send a contribution directly, you can use the Revolut account of Rodica, Rareș's mother."],[".revolut-box .btn","Send via Revolut"],
+["#bank-kicker","Bank transfer · Personal account"],["#bank-title","Bank accounts in Rodica Tomache’s name"],["#bank-intro","For direct bank transfers, use the account matching the currency of your donation."],["#bank-lei-label","RON · Romanian lei"],["#bank-eur-label","EUR · Euro"],["#bank-usd-label","USD · US dollars"],["#bank-meta","Account holder: RODICA TOMACHE · Raiffeisen Bank"],
 ["footer p:nth-child(2)","A humanitarian effort for Rareș Tomache and his family."]
 ]};
 function setLanguage(lang){
