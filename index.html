@@ -23,8 +23,11 @@ nav a:hover{color:var(--gold)}
 h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:normal}
 h1{font-size:clamp(44px,6vw,76px);line-height:1.05;margin:18px 0}
 .hero-copy p{font-size:19px;color:#e2e9e3;max-width:570px;margin:0 0 28px}
-.hero-photo{min-height:420px;overflow:hidden}
-.hero-photo img{width:100%;height:100%;min-height:420px;object-fit:cover;object-position:center}
+.hero-photo{min-height:420px;display:flex;align-items:center;justify-content:center;padding:36px;background:linear-gradient(145deg,#203b30,#101d17);text-align:center}
+.photo-placeholder{max-width:440px;padding:48px 28px;border:1px solid rgba(215,173,114,.55);color:#f7f5ef}
+.photo-placeholder span{font-family:Georgia,'Times New Roman',serif;font-size:clamp(28px,4vw,46px);letter-spacing:2px}
+.photo-placeholder p{font-size:18px;color:#e2e9e3;margin:14px 0}
+.photo-placeholder small{color:var(--gold);letter-spacing:1px;text-transform:uppercase;font-size:11px}
 .button{display:inline-block;background:var(--gold);color:#18251e;text-decoration:none;padding:14px 25px;border-radius:3px;font-size:12px;font-weight:bold;letter-spacing:1.2px}
 .button:hover{background:#e8c797}
 section{padding:78px 8%}
@@ -79,10 +82,15 @@ footer a{color:var(--gold)}
     <div class="kicker">A journey of hope and recovery</div>
     <h1>Help Bring Rareș Home</h1>
     <p>After a serious accident in Bali, Rareș needs continued treatment, specialist care and a safe medical journey back to Romania.</p>
-    <a class="button" href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener noreferrer">SUPPORT RAREȘ</a>
+    <a class="button" href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener noreferrer">SUPPORT RAREȘ — FIRST CAMPAIGN</a>
+    <p style="margin:18px 0 0;font-size:14px"><a href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener noreferrer" style="color:#f0d7b2">Also support the effort to bring Rareș home</a></p>
   </div>
-  <div class="hero-photo">
-    <img src="https://images.gofundme.com/yqPKJEaMC4MdsQkBOsAfXYe5Uuk%3D/1200x900/https%3A/d2g8igdw686xgo.cloudfront.net/107639607_178828053111760_r.png" alt="Rareș with his wife Agung and their child" fetchpriority="high">
+  <div class="hero-photo" role="img" aria-label="Photographs of Rareș will be added here">
+    <div class="photo-placeholder">
+      <span>RAREȘ TOMACHE</span>
+      <p>His story. His recovery. The journey home.</p>
+      <small>Photographs will be added soon.</small>
+    </div>
   </div>
 </section>
 
@@ -140,8 +148,9 @@ footer a{color:var(--gold)}
   <div class="section-kicker">How donations help</div>
   <h2>Help Rareș continue his recovery</h2>
   <p>Support is needed for the remaining hospital debt in Bali, current therapies and clinical-trial assessments, adapted accommodation and daily care, medical repatriation, and specialised rehabilitation in Romania.</p>
-  <a class="button" href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener noreferrer">DONATE THROUGH GOFUNDME</a>
-  <p class="note">The medical transfer estimate and timing are subject to reassessment and medical clearance. Please use the official fundraiser for contributions.</p>
+  <a class="button" href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener noreferrer">DONATE — FIRST CAMPAIGN</a>
+  <p style="margin:18px 0 0"><a href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener noreferrer">Support the separate Bring Rareș Home campaign</a></p>
+  <p class="note">The medical transfer estimate and timing are subject to reassessment and medical clearance. Please use the official fundraisers for contributions.</p>
  </div>
 </section>
 </main>
@@ -149,7 +158,8 @@ footer a{color:var(--gold)}
 <footer>
  <p><strong>RARES RECOVERY</strong></p>
  <p>A humanitarian project supporting Rareș Tomache and his family.</p>
- <p><a href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener noreferrer">Official fundraising campaign</a></p>
+ <p><a href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash" target="_blank" rel="noopener noreferrer">First campaign — accident and recovery</a></p>
+ <p><a href="https://www.gofundme.com/f/help-bring-rares-home" target="_blank" rel="noopener noreferrer">Second campaign — bringing Rareș home</a></p>
  <p>Every contribution matters.</p>
 </footer>
 </body>
