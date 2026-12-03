@@ -6,6 +6,16 @@
 <meta name="theme-color" content="#17251f">
 <title>Rareș Tomache | Help Bring Him Home</title>
 <meta name="description" content="Follow Rareș Tomache's recovery journey and help bring him safely home to Romania.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://raresrecovery.github.io/">
+<meta property="og:title" content="Help bring Rareș home">
+<meta property="og:description" content="After a devastating accident in Bali, Rareș is continuing his recovery far from home. Help bring him safely back to Romania.">
+<meta property="og:image" content="https://raresrecovery.github.io/images/A921733D-4D65-4889-BEAC-3574FFE10CBD.jpg">
+<meta property="og:image:alt" content="Rareș during a clinical assessment">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Help bring Rareș home">
+<meta name="twitter:description" content="Help Rareș return safely to Romania and continue the care he needs.">
+<meta name="twitter:image" content="https://raresrecovery.github.io/images/A921733D-4D65-4889-BEAC-3574FFE10CBD.jpg">
 <link rel="preconnect" href="https://images.gofundme.com">
 <link rel="preconnect" href="https://d2g8igdw686xgo.cloudfront.net">
 <style>
@@ -17,6 +27,12 @@ header{height:76px;padding:0 max(6vw,24px);display:flex;align-items:center;justi
 .lang-switch{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:3px}
 .language-prompt{background:#fffefa;text-align:center;padding:30px 20px 34px;border-bottom:1px solid var(--line)}
 .language-prompt p{font:700 clamp(20px,3vw,29px) Georgia,serif;color:var(--forest);margin:0 0 16px}
+.share-strip{background:#f0ede5;padding:25px 20px;text-align:center;border-bottom:1px solid var(--line)}
+.share-strip p{font:700 21px Georgia,serif;color:var(--forest);margin:0 0 14px}
+.share-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.share-actions a,.share-actions button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 18px;border:1px solid #c9c4b8;border-radius:3px;background:#fffefa;color:var(--forest);text-decoration:none;font:800 12px Arial,sans-serif;letter-spacing:.5px;cursor:pointer}
+.share-actions a:hover,.share-actions button:hover{background:#e8e2d5}
+@media(max-width:600px){.share-actions{display:grid;grid-template-columns:1fr;width:min(100%,360px);margin:auto}.share-actions a,.share-actions button{width:100%}}
 .lang-switch{display:inline-flex;gap:8px;padding:5px;border:1px solid var(--line);border-radius:4px}
 .lang-switch button{border:0;background:transparent;color:#536158;font-size:13px;font-weight:800;padding:12px 18px;cursor:pointer;border-radius:3px}
 .lang-switch button.active{background:var(--forest);color:white}
@@ -94,6 +110,14 @@ footer a{color:#e0c49a;text-decoration:none}
  <p>Want to read this page in Romanian?</p>
  <div class="lang-switch"><button type="button" id="lang-en" class="active">ENGLISH</button><button type="button" id="lang-ro">VARIANTA ÎN ROMÂNĂ</button></div>
 </div>
+<section class="share-strip" aria-label="Share this campaign">
+ <p id="share-heading">Help Rareș's story reach more people</p>
+ <div class="share-actions">
+  <a href="https://wa.me/?text=Help%20bring%20Rare%C8%99%20home%20%E2%80%94%20https%3A%2F%2Fraresrecovery.github.io%2F" target="_blank" rel="noopener" id="share-whatsapp">SHARE ON WHATSAPP</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fraresrecovery.github.io%2F" target="_blank" rel="noopener" id="share-facebook">SHARE ON FACEBOOK</a>
+  <button type="button" id="copy-link">COPY WEBSITE LINK</button>
+ </div>
+</section>
 <section id="story"><div class="wrap">
  <div class="kicker">His story</div><h2>One moment changed everything.</h2>
  <p class="intro">Rareș Tomache, 35, is from Suceava, Romania. He is a husband and father. On 22 November 2025, while in Bali, Indonesia, he was involved in a serious motorcycle collision with a bus.</p>
@@ -215,8 +239,22 @@ function setLanguage(lang){
  document.querySelector('meta[name="description"]').content=lang==="ro"?"Urmărește recuperarea lui Rareș Tomache și ajută-l să se întoarcă în siguranță acasă, în România.":"Follow Rareș Tomache's recovery journey and help bring him safely home to Romania.";
  document.getElementById("lang-en").classList.toggle("active",lang==="en");
  document.getElementById("lang-ro").classList.toggle("active",lang==="ro");
+ document.getElementById("share-heading").textContent=lang==="ro"?"Ajută povestea lui Rareș să ajungă la cât mai mulți oameni":"Help Rareș's story reach more people";
+ document.getElementById("share-whatsapp").textContent=lang==="ro"?"DISTRIBUIE PE WHATSAPP":"SHARE ON WHATSAPP";
+ document.getElementById("share-facebook").textContent=lang==="ro"?"DISTRIBUIE PE FACEBOOK":"SHARE ON FACEBOOK";
+ document.getElementById("copy-link").textContent=lang==="ro"?"COPIAZĂ LINKUL SITE-ULUI":"COPY WEBSITE LINK";
 }
 document.getElementById("lang-en").addEventListener("click",()=>setLanguage("en"));
 document.getElementById("lang-ro").addEventListener("click",()=>setLanguage("ro"));
+document.getElementById("copy-link").addEventListener("click",async()=>{
+ const url="https://raresrecovery.github.io/";
+ const button=document.getElementById("copy-link");
+ try{
+  await navigator.clipboard.writeText(url);
+  button.textContent=document.documentElement.lang==="ro"?"LINK COPIAT":"LINK COPIED";
+ }catch(e){
+  window.prompt(document.documentElement.lang==="ro"?"Copiază linkul site-ului:":"Copy the website link:",url);
+ }
+});
 setLanguage("en");
 </script></body></html>
