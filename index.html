@@ -14,6 +14,10 @@
 a{color:inherit}img{max-width:100%;display:block}
 header{height:76px;padding:0 max(6vw,24px);display:flex;align-items:center;justify-content:space-between;background:var(--paper);border-bottom:1px solid var(--line)}
 .brand{font-size:13px;font-weight:800;letter-spacing:2.4px}.brand span{color:#a17b48}
+.lang-switch{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:3px}
+.lang-switch button{border:0;background:transparent;color:#536158;font-size:11px;font-weight:800;padding:7px 9px;cursor:pointer;border-radius:2px}
+.lang-switch button.active{background:var(--forest);color:white}
+@media(max-width:780px){header{position:relative}.lang-switch{position:absolute;right:18px;top:15px}nav{padding-left:45px;padding-right:45px}}
 nav{display:flex;gap:26px}nav a{text-decoration:none;font-size:13px;color:#4d5b52}nav a:hover{color:#9a7544}
 .hero{display:grid;grid-template-columns:1fr 1fr;min-height:590px;background:var(--forest);color:white}
 .hero-copy{padding:90px max(6vw,28px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
@@ -71,7 +75,7 @@ footer a{color:#e0c49a;text-decoration:none}
 </style>
 </head>
 <body>
-<header><div class="brand">RAREȘ <span>RECOVERY</span></div><nav><a href="#story">His story</a><a href="#photos">Photos</a><a href="#treatment">Treatment</a><a href="#home">Bring him home</a></nav></header>
+<header><div class="brand">RAREȘ <span>RECOVERY</span></div><nav><a href="#story">His story</a><a href="#photos">Photos</a><a href="#treatment">Treatment</a><a href="#home">Bring him home</a></nav><div class="lang-switch"><button type="button" id="lang-en" class="active">EN</button><button type="button" id="lang-ro">RO</button></div></header>
 <main>
 <section class="hero" style="padding:0">
  <div class="hero-copy">
@@ -134,4 +138,78 @@ footer a{color:#e0c49a;text-decoration:none}
 </div></section>
 </main>
 <footer><p><strong>RAREȘ RECOVERY</strong></p><p>A humanitarian effort for Rareș Tomache and his family.</p><p><a href="https://www.gofundme.com/f/rares-is-fighting-for-his-life-after-a-severe-crash">Original campaign</a> &nbsp;·&nbsp; <a href="https://www.gofundme.com/f/help-bring-rares-home">Bring Rareș Home</a> &nbsp;·&nbsp; <a href="https://revolut.me/rodicaat9l">Revolut for Rodica</a></p></footer>
-</body></html>
+<script>
+const copy={
+ro:[
+["nav a:nth-child(1)","Povestea lui"],["nav a:nth-child(2)","Fotografii"],["nav a:nth-child(3)","Tratament"],["nav a:nth-child(4)","Adu-l acasă"],
+[".eyebrow","O familie care așteaptă să fie din nou împreună"],[".hero h1","Ajută-l pe<br>Rareș să ajungă acasă."],
+[".hero-copy p","După un accident grav petrecut în Bali, Rareș își continuă recuperarea departe de casă. Sprijinul tău îl poate ajuta să ajungă în siguranță în România și să continue îngrijirea de care are nevoie."],
+[".hero-copy .btn","Sprijină-l pe Rareș"],[".secondary-link","Citește campania „Adu-l pe Rareș acasă”"],
+["#story .kicker","Povestea lui"],["#story h2","Un moment a schimbat totul."],
+["#story .intro","Rareș Tomache, în vârstă de 34 de ani, este din Suceava, România. Este soț și tată. Pe 22 noiembrie 2025, în timp ce se afla în Bali, Indonezia, a fost implicat într-un accident grav de motocicletă cu un autobuz."],
+[".story div:first-child p:first-child","Rareș a suferit un traumatism cranio-cerebral sever, un hematom subdural bifrontal și un hemotorax drept. Medicii au efectuat o intervenție neurochirurgicală de urgență — craniectomie bifrontală și evacuarea hematomului — și au montat un dren toracic pe partea dreaptă."],
+[".story div:first-child p:last-child","A petrecut o perioadă îndelungată la terapie intensivă, necesitând comă indusă, intubație, ventilație mecanică și monitorizare continuă."],
+[".story div:last-child p:first-child","După o spitalizare îndelungată, a fost externat în februarie 2026. Are în continuare nevoie de îngrijire zilnică și recuperare specializată. Soția sa, Agung, îi este îngrijitor permanent și are grijă, în același timp, de fiul lor, Aron."],
+[".story div:last-child p:last-child","Familia locuiește cu chirie într-un spațiu adaptat nevoilor sale, în Bali, dotat cu pat de spital și echipamentele necesare îngrijirii."],
+["#photos .kicker","O privire asupra drumului său"],["#photos h2","Rareș și oamenii care îi sunt alături."],[".caption","O fotografie personală din perioada recuperării lui Rareș."],
+["#treatment .kicker","Situația actuală"],["#treatment h2","Recuperarea este un efort de zi cu zi."],
+["#treatment .intro","Rareș continuă tratamentul și recuperarea în Bali. A dat semne încurajatoare, inclusiv deschiderea ochilor și identificarea obiectelor. Nu și-a recăpătat încă vorbirea."],
+[".therapy article:nth-child(1) h3","Terapie cu secretom"],[".therapy article:nth-child(1) p","Recomandarea medicală actuală este continuarea acestui tratament în Bali pentru o perioadă suplimentară."],
+[".therapy article:nth-child(2) h3","Magnetoterapie"],[".therapy article:nth-child(2) p","Face parte din programul de recuperare desfășurat în prezent în Bali."],
+[".therapy article:nth-child(3) h3","Fizioterapie"],[".therapy article:nth-child(3) p","Ședințe continue pentru susținerea mobilității și a recuperării funcționale."],
+[".trial","<strong>Costul tratamentului:</strong> Terapia cu secretom și magnetoterapia costă împreună aproximativ <strong>200.000.000 IDR</strong> (circa <strong>10.020 €</strong> / <strong>10.868 USD</strong>, la cursuri valutare orientative din 3 decembrie 2026). Este o cheltuială majoră pe care familia nu o poate susține singură. Conversiile valutare sunt aproximative și se pot modifica în funcție de curs. Rareș este, de asemenea, evaluat pentru participarea la un studiu clinic care implică un medicament nou destinat pacienților cu traumatisme cranio-cerebrale. Eligibilitatea sa nu a fost încă confirmată."],
+["#home .kicker","Următorul pas esențial"],["#home h2","Adu-l în siguranță înapoi în România."],
+["#home .intro","Rareș are nevoie de un transfer medical specializat cu avion-ambulanță, însoțit de o echipă medicală cu experiență și echipamente adecvate. Momentul transferului depinde de confirmarea medicilor că starea lui permite călătoria."],
+["#home h3","Drumul recuperării în România"],
+[".needs li:nth-child(1)","Terapie logopedică"],[".needs li:nth-child(2)","Fizioterapie și kinetoterapie"],[".needs li:nth-child(3)","Terapie ocupațională"],[".needs li:nth-child(4)","Monitorizare neurologică"],
+[".estimate span","Cost estimativ pentru repatrierea medicală. Suma finală poate varia după evaluarea medicală."],
+[".donate .kicker","Ajutorul tău contează"],[".donate h2","Ajută-l pe Rareș să ajungă acasă."],
+[".donate .wrap > p","Donațiile sunt urgente pentru tratamente pe care familia nu le poate susține singură: terapia cu secretom și magnetoterapia costă împreună aproximativ <strong>200.000.000 IDR</strong> (circa <strong>10.020 €</strong> / <strong>10.868 USD</strong>, la cursuri valutare orientative din 3 decembrie 2026). Conversiile valutare sunt aproximative și se pot modifica în funcție de curs. Este nevoie de sprijin și pentru datoriile medicale rămase în Bali, cazarea adaptată și îngrijirea zilnică, repatrierea medicală și recuperarea specializată în România."],
+[".donate .wrap > .btn:nth-of-type(1)","Donează în campania inițială"],[".donate .wrap > .btn:nth-of-type(2)","Ajută-l pe Rareș să ajungă acasă"],
+[".revolut-box .kicker","Sprijin direct"],[".revolut-box h3","Sprijin pentru Rareș prin mama sa"],
+[".revolut-box p","Dacă preferi să trimiți o contribuție directă, poți folosi contul Revolut al Rodicăi, mama lui Rareș."],[".revolut-box .btn","Trimite prin Revolut"],
+["footer p:nth-child(2)","O inițiativă umanitară pentru Rareș Tomache și familia sa."]
+],
+en:[
+["nav a:nth-child(1)","His story"],["nav a:nth-child(2)","Photos"],["nav a:nth-child(3)","Treatment"],["nav a:nth-child(4)","Bring him home"],
+[".eyebrow","A family waiting to be together again"],[".hero h1","Help bring<br>Rareș home."],
+[".hero-copy p","After a devastating accident in Bali, Rareș is continuing his recovery far from home. Your support can help him return safely to Romania and continue the care he needs."],
+[".hero-copy .btn","Support Rareș"],[".secondary-link","Read the Bring Rareș Home campaign"],
+["#story .kicker","His story"],["#story h2","One moment changed everything."],
+["#story .intro","Rareș Tomache, 34, is from Suceava, Romania. He is a husband and father. On 22 November 2025, while in Bali, Indonesia, he was involved in a serious motorcycle collision with a bus."],
+[".story div:first-child p:first-child","Rareș suffered a severe traumatic brain injury, a bifrontal subdural haematoma and a right haemothorax. Doctors performed emergency brain surgery — a bifrontal craniectomy and clot evacuation — and inserted a right chest drain."],
+[".story div:first-child p:last-child","He spent a prolonged period in intensive care, requiring an induced coma, intubation, mechanical ventilation and continuous monitoring."],
+[".story div:last-child p:first-child","After a long hospital stay, he was discharged in February 2026. He continues to need daily care and specialised rehabilitation. His wife, Agung, is his full-time caregiver while also looking after their young son, Aron."],
+[".story div:last-child p:last-child","The family is living in adapted rented accommodation in Bali, with a hospital bed and equipment needed for his care."],
+["#photos .kicker","A glimpse of his journey"],["#photos h2","Rareș and the people beside him."],[".caption","A personal photograph from Rareș's recovery journey."],
+["#treatment .kicker","Where things stand"],["#treatment h2","Recovery is still a daily effort."],
+["#treatment .intro","Rareș continues treatment and rehabilitation in Bali. He has shown encouraging signs, including opening his eyes and identifying objects. He has not yet regained speech."],
+[".therapy article:nth-child(1) h3","Secretome therapy"],[".therapy article:nth-child(1) p","Current medical advice is to continue this treatment in Bali for an additional period."],
+[".therapy article:nth-child(2) h3","Magnetotherapy"],[".therapy article:nth-child(2) p","Part of the rehabilitation programme currently being carried out in Bali."],
+[".therapy article:nth-child(3) h3","Physiotherapy"],[".therapy article:nth-child(3) p","Ongoing work to support movement and functional recovery."],
+[".trial","<strong>The cost of treatment:</strong> Secretome therapy and magnetotherapy together cost approximately <strong>IDR 200,000,000</strong> (about <strong>€10,020</strong> / <strong>US$10,868</strong>, using indicative exchange rates on 3 December 2026). This is a major expense that the family cannot sustain on its own. Currency conversions are approximate and may change with exchange rates. Rareș is also being evaluated for a clinical trial involving a new medicine for traumatic brain injury patients. His eligibility has not yet been confirmed."],
+["#home .kicker","The next essential step"],["#home h2","Bring him safely back to Romania."],
+["#home .intro","Rareș needs a specialised medical transfer by air ambulance, with an experienced medical team and appropriate equipment. The timing depends on his doctors confirming that he is fit to travel."],
+["#home h3","The road ahead in Romania"],
+[".needs li:nth-child(1)","Speech and language therapy"],[".needs li:nth-child(2)","Physiotherapy and kinesitherapy"],[".needs li:nth-child(3)","Occupational therapy"],[".needs li:nth-child(4)","Neurological monitoring"],
+[".estimate span","Estimated cost of medical repatriation. The final amount may change after medical assessment."],
+[".donate .kicker","Your help matters"],[".donate h2","Help Rareș get home."],
+[".donate .wrap > p","Donations are urgently needed for treatment that the family cannot sustain alone: Secretome therapy and magnetotherapy together cost approximately <strong>IDR 200,000,000</strong> (about <strong>€10,020</strong> / <strong>US$10,868</strong>, using indicative exchange rates on 3 December 2026). Currency conversions are approximate and may change with exchange rates. Support is also needed for the remaining hospital debt in Bali, adapted accommodation and daily care, medical repatriation, and specialised rehabilitation in Romania."],
+[".donate .wrap > .btn:nth-of-type(1)","Donate to the original campaign"],[".donate .wrap > .btn:nth-of-type(2)","Help bring Rareș home"],
+[".revolut-box .kicker","Direct support"],[".revolut-box h3","Support Rareș through his mother"],
+[".revolut-box p","For anyone who prefers to send a contribution directly, you can use the Revolut account of Rodica, Rareș's mother."],[".revolut-box .btn","Send via Revolut"],
+["footer p:nth-child(2)","A humanitarian effort for Rareș Tomache and his family."]
+]};
+function setLanguage(lang){
+ const entries=copy[lang]||copy.en;
+ entries.forEach(([selector,value])=>{const el=document.querySelector(selector);if(el)el.innerHTML=value;});
+ document.documentElement.lang=lang;
+ document.title=lang==="ro"?"Rareș Tomache | Ajută-l să ajungă acasă":"Rareș Tomache | Help Bring Him Home";
+ document.querySelector('meta[name="description"]').content=lang==="ro"?"Urmărește recuperarea lui Rareș Tomache și ajută-l să se întoarcă în siguranță acasă, în România.":"Follow Rareș Tomache's recovery journey and help bring him safely home to Romania.";
+ document.getElementById("lang-en").classList.toggle("active",lang==="en");
+ document.getElementById("lang-ro").classList.toggle("active",lang==="ro");
+}
+document.getElementById("lang-en").addEventListener("click",()=>setLanguage("en"));
+document.getElementById("lang-ro").addEventListener("click",()=>setLanguage("ro"));
+setLanguage("en");
+</script></body></html>
